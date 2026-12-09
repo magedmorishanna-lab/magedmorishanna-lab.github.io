@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>plugnplay - digital payment solutions</title>
+<meta name="description" content="plugnplay: payments engineering and compliance for banks, PSPs and fintechs in Egypt, Africa and the Gulf.">
+<link rel="stylesheet" href="/main.css">
+<script>
+  window.configuration = { documents: [], hasStyles: true, host: "", lease: "", origin: "", styleAssets: [] };
+  (function () {
+    var h = window.location.hash.replace(/^#/, "");
+    var p = window.location.pathname.replace(/\/index\.html$/, "").replace(/\/$/, "");
+    var route = h || p || "/";
+    window.instinctFile = {
+      initialRoute: route,
+      route: function (next) { try { window.history.replaceState(null, "", next); } catch (e) {} }
+    };
+  })();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module" src="/main.js"></script>
+</body>
+</html>
