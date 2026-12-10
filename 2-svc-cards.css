@@ -1,4 +1,4 @@
-/* ---------- Home page services block: four category cards (Dec 10, 2026) ---------- */
+/* Services block on the home page: four category cards (Dec 10, 2026) */
 .pnp-svc-cards {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -10,7 +10,7 @@
   flex-direction: column;
   align-items: center;
   text-align: center;
-  padding: 26px 20px;
+  padding: 28px 20px 26px;
   border-radius: 20px;
   color: #ffffff;
   text-decoration: none;
@@ -31,16 +31,16 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 56px;
-  height: 56px;
-  border-radius: 15px;
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
   background: #ffffff;
-  margin-bottom: 16px;
+  margin-bottom: 18px;
   flex: none;
 }
 .pnp-svc-ic svg {
-  width: 30px;
-  height: 30px;
+  width: 31px;
+  height: 31px;
 }
 .pnp-svc-card--purple .pnp-svc-ic {
   color: #4c00ff;
@@ -50,15 +50,15 @@
 }
 .pnp-svc-title {
   font-family: "Comfortaa", sans-serif;
-  font-size: 17px;
+  font-size: 18px;
   font-weight: 700;
   line-height: 1.35;
   margin: 0 0 12px;
   color: #ffffff;
 }
 .pnp-svc-list {
-  font-size: 13.5px;
-  line-height: 1.6;
+  font-size: 14.5px;
+  line-height: 1.55;
   margin: 0;
   color: rgba(255, 255, 255, 0.95);
 }
@@ -66,7 +66,7 @@ html[lang=ar] .pnp-svc-title {
   line-height: 1.5;
 }
 html[lang=ar] .pnp-svc-list {
-  line-height: 1.75;
+  line-height: 1.8;
 }
 @media (max-width: 1024px) {
   .pnp-svc-cards {
@@ -74,7 +74,7 @@ html[lang=ar] .pnp-svc-list {
     gap: 14px;
   }
   .pnp-svc-title {
-    font-size: 16px;
+    font-size: 17px;
   }
 }
 @media (max-width: 640px) {
@@ -85,9 +85,12 @@ html[lang=ar] .pnp-svc-list {
   .pnp-svc-card {
     padding: 24px 20px;
   }
+  .pnp-svc-title {
+    font-size: 18px;
+  }
   .pnp-svc-list {
-    font-size: 14px;
-    line-height: 1.65;
+    font-size: 15px;
+    line-height: 1.6;
   }
 }
 html.pnp-narrow .pnp-svc-cards {
