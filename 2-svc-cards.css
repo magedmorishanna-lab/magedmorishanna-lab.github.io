@@ -202,3 +202,9 @@ html[lang=ar] .pnp-quad-name {
 html[lang=ar] .pnp-quad-detail {
   line-height: 1.8;
 }
+
+/* Keep the pillar detail lines readable on the wide 2x2 cards (Dec 10, 2026) */
+.pnp-quad-detail {
+  max-width: 420px;
+  margin-inline: auto;
+}
