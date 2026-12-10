@@ -1,0 +1,70 @@
+
+/* --- Mobile Services menu fix (2026-12-10) ---------------------------------
+   On phones whose browser reports a wide layout viewport, main.tsx adds
+   html.pnp-narrow, but the desktop (>=901px) mega-menu rules still applied:
+   the panel stayed purple with dark text and 3-4 columns running off screen.
+   Keep the phone presentation of the Services dropdown whenever pnp-narrow
+   is on, at any viewport width. */
+html.pnp-narrow .pnp-mega {
+  background: #ffffff !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  position: static !important;
+  overflow: visible !important;
+}
+html.pnp-narrow .pnp-mega-inner {
+  display: block !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 0 !important;
+  max-width: none !important;
+  padding: 0 0 8px !important;
+  padding-inline-start: 14px !important;
+  box-sizing: border-box;
+}
+html.pnp-narrow .pnp-mega-all {
+  display: block !important;
+  color: #4c00ff !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  padding: 10px 0 4px !important;
+}
+html.pnp-narrow .pnp-mega-cats {
+  display: none !important;
+}
+html.pnp-narrow .pnp-mega-panes {
+  padding: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+html.pnp-narrow .pnp-mega-col,
+html.pnp-narrow .pnp-mega-col.is-active {
+  display: flex !important;
+  flex-direction: column !important;
+  grid-template-columns: none !important;
+  gap: 0 !important;
+  padding: 0 !important;
+}
+html.pnp-narrow .pnp-header .pnp-nav .pnp-mega-col .pnp-mega-title,
+html.pnp-narrow .pnp-header.is-solid .pnp-nav .pnp-mega-col .pnp-mega-title {
+  color: #14141a !important;
+  border: 0 !important;
+  margin: 0 !important;
+  padding: 10px 0 2px !important;
+  font-size: 13px !important;
+  align-self: auto !important;
+}
+html.pnp-narrow .pnp-header .pnp-nav .pnp-mega-col .pnp-mega-item,
+html.pnp-narrow .pnp-header.is-solid .pnp-nav .pnp-mega-col .pnp-mega-item {
+  display: block !important;
+  color: #14141a !important;
+  font-size: 13px !important;
+  padding: 7px 0 !important;
+  padding-inline-start: 12px !important;
+  border-top: 0 !important;
+  overflow-wrap: anywhere;
+}
+html.pnp-narrow .pnp-header .pnp-nav .pnp-mega-col .pnp-mega-item:hover,
+html.pnp-narrow .pnp-header.is-solid .pnp-nav .pnp-mega-col .pnp-mega-item:hover {
+  color: #4c00ff !important;
+}
