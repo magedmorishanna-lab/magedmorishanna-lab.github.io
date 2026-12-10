@@ -1,1 +1,1 @@
-import "./3-main.js";
+import "./26-3-main-patched.js";
