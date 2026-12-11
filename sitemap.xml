@@ -13,16 +13,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://plugnplay-solutions.com/"/>
   </url>
   <url>
-    <loc>https://plugnplay-solutions.com/ar/book</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://plugnplay-solutions.com/book"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://plugnplay-solutions.com/ar/book"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://plugnplay-solutions.com/book"/>
+    <loc>https://plugnplay-solutions.com/ar/book/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plugnplay-solutions.com/book/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plugnplay-solutions.com/ar/book/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plugnplay-solutions.com/book/"/>
   </url>
   <url>
-    <loc>https://plugnplay-solutions.com/ar/insights</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://plugnplay-solutions.com/insights"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://plugnplay-solutions.com/ar/insights"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://plugnplay-solutions.com/insights"/>
+    <loc>https://plugnplay-solutions.com/ar/insights/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plugnplay-solutions.com/insights/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plugnplay-solutions.com/ar/insights/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plugnplay-solutions.com/insights/"/>
   </url>
   <url>
     <loc>https://plugnplay-solutions.com/ar/insights/3d-secure-and-sca/</loc>
@@ -79,10 +79,10 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://plugnplay-solutions.com/insights/vapt-what-a-penetration-test-proves/"/>
   </url>
   <url>
-    <loc>https://plugnplay-solutions.com/ar/services</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://plugnplay-solutions.com/services"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://plugnplay-solutions.com/ar/services"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://plugnplay-solutions.com/services"/>
+    <loc>https://plugnplay-solutions.com/ar/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plugnplay-solutions.com/services/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plugnplay-solutions.com/ar/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plugnplay-solutions.com/services/"/>
   </url>
   <url>
     <loc>https://plugnplay-solutions.com/ar/services/acquiring-modules/</loc>
@@ -331,16 +331,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://plugnplay-solutions.com/services/web-portals-dashboards/"/>
   </url>
   <url>
-    <loc>https://plugnplay-solutions.com/book</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://plugnplay-solutions.com/book"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://plugnplay-solutions.com/ar/book"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://plugnplay-solutions.com/book"/>
+    <loc>https://plugnplay-solutions.com/book/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plugnplay-solutions.com/book/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plugnplay-solutions.com/ar/book/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plugnplay-solutions.com/book/"/>
   </url>
   <url>
-    <loc>https://plugnplay-solutions.com/insights</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://plugnplay-solutions.com/insights"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://plugnplay-solutions.com/ar/insights"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://plugnplay-solutions.com/insights"/>
+    <loc>https://plugnplay-solutions.com/insights/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plugnplay-solutions.com/insights/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plugnplay-solutions.com/ar/insights/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plugnplay-solutions.com/insights/"/>
   </url>
   <url>
     <loc>https://plugnplay-solutions.com/insights/3d-secure-and-sca/</loc>
@@ -397,10 +397,10 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://plugnplay-solutions.com/insights/vapt-what-a-penetration-test-proves/"/>
   </url>
   <url>
-    <loc>https://plugnplay-solutions.com/services</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://plugnplay-solutions.com/services"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://plugnplay-solutions.com/ar/services"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://plugnplay-solutions.com/services"/>
+    <loc>https://plugnplay-solutions.com/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plugnplay-solutions.com/services/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plugnplay-solutions.com/ar/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plugnplay-solutions.com/services/"/>
   </url>
   <url>
     <loc>https://plugnplay-solutions.com/services/acquiring-modules/</loc>
