@@ -648,4 +648,8 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://plugnplay-solutions.com/ar/services/web-portals-dashboards/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://plugnplay-solutions.com/services/web-portals-dashboards/"/>
   </url>
+  <url>
+    <loc>https://plugnplay-solutions.com/ar/insights/penetration-testing-egypt/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plugnplay-solutions.com/ar/insights/penetration-testing-egypt/"/>
+  </url>
 </urlset>
