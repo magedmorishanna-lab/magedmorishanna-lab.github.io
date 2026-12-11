@@ -16671,8 +16671,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "avs-and-cvv-what-they-check": { en: avs_and_cvv_what_they_check_en_photo_default, ar: avs_and_cvv_what_they_check_ar_photo_default },
     "3d-secure-and-sca": { en: d_secure_and_sca_en_photo_default, ar: d_secure_and_sca_ar_photo_default },
     "soc-1-and-soc-2-what-the-report-proves": { en: soc_1_and_soc_2_what_the_report_proves_en_photo_default, ar: soc_1_and_soc_2_what_the_report_proves_ar_photo_default },
-    "vapt-what-a-penetration-test-proves": { en: vapt_what_a_penetration_test_proves_en_photo_default, ar: vapt_what_a_penetration_test_proves_ar_photo_default },
-    "penetration-testing-egypt": { en: vapt_what_a_penetration_test_proves_en_photo_default, ar: vapt_what_a_penetration_test_proves_ar_photo_default }
+    "vapt-what-a-penetration-test-proves": { en: vapt_what_a_penetration_test_proves_en_photo_default, ar: vapt_what_a_penetration_test_proves_ar_photo_default }
   };
   var cardArt = {
     "payment-gateway-middle-east": { en: card_payment_gateway_middle_east_en_default, ar: card_payment_gateway_middle_east_ar_default },
