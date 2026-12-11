@@ -19171,7 +19171,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const { isAr } = useLang();
     import_react32.default.useEffect(() => {
       window.scrollTo(0, 0);
-      document.title = (isAr ? ui2.indexTitle.ar : ui2.indexTitle.en) + " | plugnplay";
+      /* page title comes from the static HTML */
     }, [isAr]);
     return /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)(import_jsx_runtime30.Fragment, { children: [
       /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-hero pnp-hero--compact pnp-hero--sp", children: [
