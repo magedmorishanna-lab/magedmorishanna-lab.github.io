@@ -14311,8 +14311,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "Talk to an expert": "\u062A\u062D\u062F\u0651\u062B \u0625\u0644\u0649 \u062E\u0628\u064A\u0631",
     // hero
     "Digital payments & transformation consultancy": "\u0627\u0633\u062A\u0634\u0627\u0631\u0627\u062A \u0627\u0644\u0645\u062F\u0641\u0648\u0639\u0627\u062A \u0627\u0644\u0631\u0642\u0645\u064A\u0629 \u0648\u0627\u0644\u062A\u062D\u0648\u0644 \u0627\u0644\u0631\u0642\u0645\u064A",
-    "Payments that snap into place.": "\u0645\u062F\u0641\u0648\u0639\u0627\u062A \u062C\u0627\u0647\u0632\u0629 \u062A\u0648\u0635\u0651\u0644\u0647\u0627 \u0648\u062A\u0634\u062A\u063A\u0644 \u0645\u0646 \u0623\u0648\u0644 \u064A\u0648\u0645.",
-    "Stay ready continuously.": "\u0627\u0628\u0642\u064E \u062C\u0627\u0647\u0632\u064B\u0627 \u062F\u0627\u0626\u0645\u064B\u0627.",
+    "PLUG INTO SIMPLER PAYMENT SOLUTIONS.": "\u0627\u0634\u0628\u0643 \u0639\u0644\u0649 \u062D\u0644\u0648\u0644 \u062F\u0641\u0639 \u0623\u0628\u0633\u0637.",
+    "PLAY WITH A SIMPLER BUSINESS.": "\u0648\u0627\u0644\u0639\u0628 \u0628\u0634\u063A\u0644 \u0623\u0628\u0633\u0637.",
     "plugnplay helps financial institutions and enterprises scale securely, govern effectively, and innovate with confidence.": "\u062A\u0633\u0627\u0639\u062F plugnplay \u0627\u0644\u0645\u0624\u0633\u0633\u0627\u062A \u0627\u0644\u0645\u0627\u0644\u064A\u0629 \u0648\u0627\u0644\u0634\u0631\u0643\u0627\u062A \u0639\u0644\u0649 \u0627\u0644\u062A\u0648\u0633\u0639 \u0628\u0623\u0645\u0627\u0646\u060C \u0648\u0627\u0644\u062D\u0648\u0643\u0645\u0629 \u0628\u0641\u0627\u0639\u0644\u064A\u0629\u060C \u0648\u0627\u0644\u0627\u0628\u062A\u0643\u0627\u0631 \u0628\u062B\u0642\u0629.",
     "Book a consultation": "\u0627\u062D\u062C\u0632 \u0627\u0633\u062A\u0634\u0627\u0631\u0629",
     "Explore services": "\u0627\u0633\u062A\u0643\u0634\u0641 \u0627\u0644\u062E\u062F\u0645\u0627\u062A",
@@ -17475,8 +17475,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-hero-copy", children: [
             /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("p", { className: "pnp-eyebrow", children: "Digital payments & transformation consultancy" }),
             /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("h1", { className: "pnp-h1", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("span", { className: "pnp-h1-l1", children: "Payments that snap into place." }),
-              /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("span", { className: "pnp-h1-l2", children: "Stay ready continuously." })
+              /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("span", { className: "pnp-h1-l1", children: "PLUG INTO SIMPLER PAYMENT SOLUTIONS." }),
+              /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("span", { className: "pnp-h1-l2", children: "PLAY WITH A SIMPLER BUSINESS." })
             ] }),
             /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("p", { className: "pnp-sub", children: "plugnplay helps financial institutions and enterprises scale securely, govern effectively, and innovate with confidence." }),
             /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-ctas", children: [
