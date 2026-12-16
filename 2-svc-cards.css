@@ -78,20 +78,13 @@ html[lang=ar] .pnp-svc-list {
   }
 }
 @media (max-width: 640px) {
-  .pnp-svc-cards {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 14px;
-  }
-  .pnp-svc-card {
-    padding: 24px 20px;
-  }
-  .pnp-svc-title {
-    font-size: 18px;
-  }
-  .pnp-svc-list {
-    font-size: 15px;
-    line-height: 1.6;
-  }
+  .pnp-svc-cards { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .pnp-svc-card { padding: 18px 16px; border-radius: 16px; align-items: flex-start; text-align: start; }
+  .pnp-svc-ic { width: 40px; height: 40px; border-radius: 11px; margin-bottom: 12px; }
+  .pnp-svc-ic svg { width: 21px; height: 21px; }
+  .pnp-svc-title { font-size: 15.5px; line-height: 1.3; margin: 0 0 6px; }
+  .pnp-svc-list { font-size: 13px; line-height: 1.5; }
+  .pnp-section-head { margin-bottom: 20px; }
 }
 html.pnp-narrow .pnp-svc-cards {
   display: grid;
@@ -207,4 +200,79 @@ html[lang=ar] .pnp-quad-detail {
 .pnp-quad-detail {
   max-width: 420px;
   margin-inline: auto;
+}
+
+/* ---------- Mobile: one compact stacked layout for all four "4 systems" cards (Dec 16, 2026) ---------- */
+@media (max-width: 700px) {
+  .pnp-quad,
+  html.pnp-narrow .pnp-quad {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .pnp-quad-card,
+  .pnp-quad-card--01,
+  .pnp-quad-card--02,
+  .pnp-quad-card--03,
+  .pnp-quad-card--04,
+  html.pnp-narrow .pnp-quad-card,
+  html.pnp-narrow .pnp-quad-card--01,
+  html.pnp-narrow .pnp-quad-card--02,
+  html.pnp-narrow .pnp-quad-card--03,
+  html.pnp-narrow .pnp-quad-card--04 {
+    min-height: 0;
+    padding: 18px 16px;
+    border-radius: 16px;
+    align-items: flex-start;
+  }
+  .pnp-quad-card .pnp-quad-text,
+  .pnp-quad-card--02 .pnp-quad-text,
+  .pnp-quad-card--04 .pnp-quad-text,
+  html.pnp-narrow .pnp-quad-card .pnp-quad-text,
+  html.pnp-narrow .pnp-quad-card--02 .pnp-quad-text,
+  html.pnp-narrow .pnp-quad-card--04 .pnp-quad-text {
+    width: 100%;
+    text-align: start;
+  }
+  .pnp-quad-card .pnp-quad-top,
+  .pnp-quad-card--02 .pnp-quad-top,
+  .pnp-quad-card--04 .pnp-quad-top,
+  html.pnp-narrow .pnp-quad-card .pnp-quad-top,
+  html.pnp-narrow .pnp-quad-card--02 .pnp-quad-top,
+  html.pnp-narrow .pnp-quad-card--04 .pnp-quad-top {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+  .pnp-quad-card .pnp-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 11px;
+    margin: 0;
+  }
+  .pnp-quad-card .pnp-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+  .pnp-quad-num {
+    font-size: 12px;
+    line-height: 1.2;
+    margin: 0;
+  }
+  .pnp-quad-name {
+    font-size: 15.5px;
+    line-height: 1.3;
+    margin: 0 0 6px;
+  }
+  .pnp-quad-tag {
+    font-size: 11px;
+    margin: 0 0 8px;
+  }
+  .pnp-quad-detail {
+    font-size: 13px;
+    line-height: 1.5;
+    max-width: none;
+    margin-inline: 0;
+  }
 }
