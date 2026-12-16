@@ -12136,3 +12136,14 @@ html.pnp-narrow .pnp-section-head {
     line-height: 1.3;
   }
 }
+
+/* The mission highlight is one unbreakable phrase, and on a phone it is wider
+   than its card, which pushed the whole page sideways. Let it wrap there and
+   keep the pill on each line. */
+@media (max-width: 760px) {
+  .pnp-purpose-mark {
+    white-space: normal;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+}
