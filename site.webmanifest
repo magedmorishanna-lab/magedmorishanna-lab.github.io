@@ -1,12 +1,12 @@
 {
-  "name": "Plug n Play",
-  "short_name": "Plug n Play",
+  "name": "Modullars",
+  "short_name": "Modullars",
   "id": "/",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "theme_color": "#621ECD",
-  "background_color": "#621ECD",
+  "theme_color": "#4C02F9",
+  "background_color": "#4C02F9",
   "icons": [
     {
       "src": "/icon-192.png",

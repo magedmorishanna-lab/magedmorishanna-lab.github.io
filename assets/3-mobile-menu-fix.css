@@ -24,7 +24,7 @@ html.pnp-narrow .pnp-mega-inner {
 }
 html.pnp-narrow .pnp-mega-all {
   display: block !important;
-  color: #4c00ff !important;
+  color: #4c02f9 !important;
   font-size: 13px !important;
   font-weight: 700 !important;
   padding: 10px 0 4px !important;
@@ -66,5 +66,5 @@ html.pnp-narrow .pnp-header.is-solid .pnp-nav .pnp-mega-col .pnp-mega-item {
 }
 html.pnp-narrow .pnp-header .pnp-nav .pnp-mega-col .pnp-mega-item:hover,
 html.pnp-narrow .pnp-header.is-solid .pnp-nav .pnp-mega-col .pnp-mega-item:hover {
-  color: #4c00ff !important;
+  color: #4c02f9 !important;
 }

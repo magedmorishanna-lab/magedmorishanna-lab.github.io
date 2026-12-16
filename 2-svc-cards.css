@@ -22,10 +22,10 @@
   box-shadow: 0 20px 44px rgba(76, 0, 255, 0.24);
 }
 .pnp-svc-card--purple {
-  background: linear-gradient(158deg, #5a12ff 0%, #4c00ff 100%);
+  background: linear-gradient(158deg, #5a12ff 0%, #4c02f9 100%);
 }
 .pnp-svc-card--coral {
-  background: linear-gradient(158deg, #ff6a5e 0%, #ff5252 100%);
+  background: linear-gradient(158deg, #ff6a5e 0%, #ff5256 100%);
 }
 .pnp-svc-ic {
   display: flex;
@@ -43,10 +43,10 @@
   height: 31px;
 }
 .pnp-svc-card--purple .pnp-svc-ic {
-  color: #4c00ff;
+  color: #4c02f9;
 }
 .pnp-svc-card--coral .pnp-svc-ic {
-  color: #ff5252;
+  color: #ff5256;
 }
 .pnp-svc-title {
   font-family: "Comfortaa", sans-serif;
@@ -126,11 +126,11 @@ html.pnp-narrow .pnp-svc-card {
 }
 .pnp-quad-card--01,
 .pnp-quad-card--04 {
-  background: linear-gradient(158deg, #5a12ff 0%, #4c00ff 100%);
+  background: linear-gradient(158deg, #5a12ff 0%, #4c02f9 100%);
 }
 .pnp-quad-card--02,
 .pnp-quad-card--03 {
-  background: linear-gradient(158deg, #ff6a5e 0%, #ff5252 100%);
+  background: linear-gradient(158deg, #ff6a5e 0%, #ff5256 100%);
 }
 @media (min-width: 701px) {
   .pnp-quad-card--01,
@@ -161,11 +161,11 @@ html.pnp-narrow .pnp-svc-card {
   height: 58px;
   border-radius: 16px;
   background: #ffffff;
-  color: #4c00ff;
+  color: #4c02f9;
 }
 .pnp-quad-card--02 .pnp-icon,
 .pnp-quad-card--03 .pnp-icon {
-  color: #ff5252;
+  color: #ff5256;
 }
 .pnp-quad-card .pnp-icon svg {
   width: 31px;

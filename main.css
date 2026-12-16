@@ -5029,7 +5029,7 @@ body {
   text-decoration: none;
 }
 .pnp-brand img {
-  height: 26px;
+  height: 31px;
   width: auto;
   display: block;
 }
@@ -5066,7 +5066,7 @@ body {
 }
 .pnp-header.is-solid .pnp-nav a:hover,
 .pnp-header.is-solid .pnp-nav .pnp-navbtn:hover {
-  color: #4c00ff;
+  color: #4c02f9;
 }
 .pnp-nav .pnp-navbtn {
   background: none;
@@ -5083,7 +5083,7 @@ body {
   display: inline-block;
   white-space: nowrap;
   background: #ffffff;
-  color: #4c00ff;
+  color: #4c02f9;
   text-decoration: none;
   font-family: "Comfortaa", sans-serif;
   font-weight: 600;
@@ -5093,7 +5093,7 @@ body {
   transition: background 0.25s ease, color 0.25s ease;
 }
 .pnp-header.is-solid .pnp-cta-header {
-  background: #4c00ff;
+  background: #4c02f9;
   color: #ffffff;
 }
 .pnp-burger {
@@ -5146,7 +5146,7 @@ body {
   color: #ffffff;
 }
 .pnp-ticker-sep {
-  color: #FF5252;
+  color: #FF5256;
   margin: 0 16px;
 }
 @keyframes pnp-ticker {
@@ -5175,7 +5175,7 @@ body {
   }
 }
 .pnp-hero {
-  background: #4c00ff;
+  background: #4c02f9;
   text-align: center;
   margin: calc(-64px - var(--file-pad-y, 40px)) calc(-1 * var(--file-pad-x, 24px)) 0;
   padding: 130px var(--file-pad-x, 24px) 0;
@@ -5233,7 +5233,7 @@ body {
   display: inline-block;
   white-space: nowrap;
   background: #ffffff;
-  color: #4c00ff;
+  color: #4c02f9;
   text-decoration: none;
   font-family: "Comfortaa", sans-serif;
   font-weight: 600;
@@ -5293,7 +5293,7 @@ body {
   display: inline-block;
   background: #efe9ff;
   border: 1px solid #d9cbff;
-  color: #4c00ff;
+  color: #4c02f9;
   font-family: "Comfortaa", sans-serif;
   font-weight: 600;
   font-size: 12.5px;
@@ -5341,7 +5341,7 @@ body {
   height: 44px;
   border-radius: 13px;
   background: #f4f0ff;
-  color: #4c00ff;
+  color: #4c02f9;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -5382,7 +5382,7 @@ body {
   display: inline-block;
   font-size: 12.5px;
   font-weight: 700;
-  color: #4c00ff;
+  color: #4c02f9;
   text-decoration: none;
 }
 .pnp-more:hover {
@@ -5444,7 +5444,7 @@ body {
     linear-gradient(
       135deg,
       #7A4DFF,
-      #4C00FF);
+      #4C02F9);
   border-radius: 24px;
   padding: 42px 32px 148px;
   text-align: center;
@@ -5506,7 +5506,7 @@ body {
 }
 .pnp-why-card--red .pnp-icon {
   background: #fff1f1;
-  color: #FF5252;
+  color: #FF5256;
 }
 .pnp-why-card-title {
   font-family: "Comfortaa", sans-serif;
@@ -5528,19 +5528,19 @@ body {
   font-family: "Comfortaa", sans-serif;
   font-weight: 700;
   font-size: 12.5px;
-  color: #4C00FF;
+  color: #4C02F9;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 .pnp-why-card--red .pnp-tag {
-  color: #FF5252;
+  color: #FF5256;
 }
 .pnp-arrow {
   width: 28px;
   height: 28px;
   border-radius: 999px;
-  border: 1.5px solid #4C00FF;
-  color: #4C00FF;
+  border: 1.5px solid #4C02F9;
+  color: #4C02F9;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -5548,8 +5548,8 @@ body {
   flex: none;
 }
 .pnp-why-card--red .pnp-arrow {
-  border-color: #FF5252;
-  color: #FF5252;
+  border-color: #FF5256;
+  color: #FF5256;
 }
 .pnp-eco-bar {
   margin-top: 24px;
@@ -5564,7 +5564,7 @@ body {
   text-align: center;
 }
 .pnp-eco-pill {
-  background: #FF5252;
+  background: #FF5256;
   color: #ffffff;
   border-radius: 999px;
   padding: 7px 16px;
@@ -5772,7 +5772,7 @@ html[dir=rtl] .pnp-marquee {
   opacity: 1;
 }
 .pnp-sitefooter {
-  background: #4c00ff;
+  background: #4c02f9;
   margin: 88px calc(-1 * var(--file-pad-x, 24px)) 0;
   padding: 64px var(--file-pad-x, 24px) 20px;
   color: #ffffff;
@@ -5954,18 +5954,18 @@ html[dir=rtl] .pnp-marquee {
 }
 .pnp-offer-card--red .pnp-icon {
   background: #fff1f1;
-  color: #FF5252;
+  color: #FF5256;
 }
 .pnp-offer-title {
   font-family: "Comfortaa", sans-serif;
   font-size: 16.5px;
   font-weight: 700;
   line-height: 1.35;
-  color: #4C00FF;
+  color: #4C02F9;
   margin: 0 0 10px;
 }
 .pnp-offer-card--red .pnp-offer-title {
-  color: #FF5252;
+  color: #FF5256;
 }
 .pnp-offer-card .pnp-card-detail {
   flex: 1;
@@ -5974,7 +5974,7 @@ html[dir=rtl] .pnp-marquee {
   margin-top: 14px;
 }
 .pnp-offer-card--red .pnp-more {
-  color: #FF5252;
+  color: #FF5256;
 }
 .pnp-offer-foot {
   display: flex;
@@ -5989,7 +5989,7 @@ html[dir=rtl] .pnp-marquee {
     linear-gradient(
       135deg,
       #5c1aff,
-      #4C00FF);
+      #4C02F9);
   color: #ffffff;
   font-family: "Comfortaa", sans-serif;
   font-weight: 700;
@@ -6026,7 +6026,7 @@ html[dir=rtl] .pnp-marquee {
     linear-gradient(
       135deg,
       #ff6b6b,
-      #FF5252 60%,
+      #FF5256 60%,
       #ef4444);
   box-shadow: 0 18px 44px rgba(255, 82, 82, 0.22);
 }
@@ -6038,7 +6038,7 @@ html[dir=rtl] .pnp-marquee {
     linear-gradient(
       135deg,
       #5c1aff,
-      #4C00FF 60%,
+      #4C02F9 60%,
       #3d00d6);
   box-shadow: 0 18px 44px rgba(76, 0, 255, 0.2);
 }
@@ -6060,7 +6060,7 @@ html[dir=rtl] .pnp-marquee {
   color: #ef4444;
 }
 .pnp-purpose-card--mission .pnp-purpose-chip {
-  color: #4C00FF;
+  color: #4C02F9;
 }
 .pnp-purpose-chip svg {
   width: 18px;
@@ -6087,10 +6087,10 @@ html[dir=rtl] .pnp-marquee {
   padding: 8px 16px;
 }
 .pnp-purpose-card--vision .pnp-purpose-tag {
-  background: #4C00FF;
+  background: #4C02F9;
 }
 .pnp-purpose-card--mission .pnp-purpose-tag {
-  background: #FF5252;
+  background: #FF5256;
 }
 .pnp-purpose-bar {
   margin-top: 18px;
@@ -6111,7 +6111,7 @@ html[dir=rtl] .pnp-marquee {
   font-weight: 700;
 }
 .pnp-purpose-pill--red {
-  background: #FF5252;
+  background: #FF5256;
   color: #ffffff;
 }
 .pnp-purpose-pill--white {
@@ -6119,7 +6119,7 @@ html[dir=rtl] .pnp-marquee {
   color: #14141a;
 }
 .pnp-purpose-pill--purple {
-  background: #4C00FF;
+  background: #4C02F9;
   color: #ffffff;
 }
 .pnp-intro-cards {
@@ -6158,7 +6158,7 @@ html[dir=rtl] .pnp-marquee {
 }
 .pnp-intro-card--red .pnp-icon {
   background: #fff1f1;
-  color: #FF5252;
+  color: #FF5256;
 }
 .pnp-intro-title {
   font-family: "Comfortaa", sans-serif;
@@ -6168,11 +6168,11 @@ html[dir=rtl] .pnp-marquee {
   margin: 0 0 10px;
 }
 .pnp-intro-mark {
-  color: #4C00FF;
+  color: #4C02F9;
   font-weight: 700;
 }
 .pnp-intro-card--red .pnp-intro-mark {
-  color: #FF5252;
+  color: #FF5256;
 }
 @media (max-width: 900px) {
   .pnp-stackgrid,
@@ -6207,7 +6207,7 @@ html[dir=rtl] .pnp-marquee {
     padding: 12px var(--file-pad-x, 24px);
   }
   .pnp-brand img {
-    height: 20px;
+    height: 24px;
   }
   .pnp-cta-header {
     padding: 9px 15px;
@@ -6357,7 +6357,7 @@ html[dir=rtl] .pnp-marquee {
 }
 @media (max-width: 380px) {
   .pnp-brand img {
-    height: 18px;
+    height: 21px;
   }
   .pnp-cta-header {
     padding: 8px 12px;
@@ -6414,7 +6414,7 @@ html[dir=rtl] .pnp-marquee {
     radial-gradient(
       ellipse at 50% 45%,
       #6a2bff 0%,
-      #4c00ff 62%,
+      #4c02f9 62%,
       #3f00d6 100%);
   border: 1px solid rgba(255, 255, 255, 0.22);
   box-shadow: 0 24px 60px rgba(20, 0, 80, 0.35);
@@ -6512,10 +6512,10 @@ html[dir=rtl] .pnp-marquee {
 .pnp-header .pnp-nav .pnp-mega-title {
   font-weight: 700;
   font-size: 14px;
-  color: #4c00ff;
+  color: #4c02f9;
   padding-bottom: 10px;
   margin-bottom: 6px;
-  border-bottom: 2px solid #FF5252;
+  border-bottom: 2px solid #FF5256;
   align-self: flex-start;
 }
 .pnp-header .pnp-nav .pnp-mega-item {
@@ -6524,7 +6524,7 @@ html[dir=rtl] .pnp-marquee {
   padding: 6px 0;
 }
 .pnp-header .pnp-nav .pnp-mega-item:hover {
-  color: #4c00ff;
+  color: #4c02f9;
 }
 @media (max-width: 700px) {
   .pnp-dd {
@@ -6668,7 +6668,7 @@ html[dir=rtl] .pnp-marquee {
   height: 44px;
   border-radius: 14px;
   background: #f3efff;
-  color: #4c00ff;
+  color: #4c02f9;
   font-family: "Comfortaa", sans-serif;
   font-weight: 700;
   font-size: 16px;
@@ -6680,7 +6680,7 @@ html[dir=rtl] .pnp-marquee {
 .pnp-sp-cta-btn {
   display: inline-block;
   margin-top: 22px;
-  background: #4c00ff;
+  background: #4c02f9;
   color: #ffffff;
 }
 .pnp-sp-more {
@@ -6691,7 +6691,7 @@ html[dir=rtl] .pnp-marquee {
   margin-top: 30px;
 }
 .pnp-sp-more a {
-  color: #4c00ff;
+  color: #4c02f9;
   font-weight: 700;
   font-size: 14px;
   text-decoration: none;
@@ -6763,8 +6763,8 @@ html[dir=rtl] .pnp-marquee {
   color: #ffffff;
 }
 .pnp-footer-social:hover {
-  background: #4C00FF;
-  border-color: #4C00FF;
+  background: #4C02F9;
+  border-color: #4C02F9;
 }
 .pnp-mega-all {
   display: none;
@@ -6783,7 +6783,7 @@ html[dir=rtl] .pnp-marquee {
     display: block;
     font-size: 13px;
     font-weight: 700;
-    color: #4c00ff !important;
+    color: #4c02f9 !important;
     padding: 8px 0 2px 0;
     border-top: 0;
   }
@@ -6832,12 +6832,12 @@ html[dir=rtl] .pnp-marquee {
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #4C00FF;
+  color: #4C02F9;
   margin: 0 0 10px;
 }
 .pnp-four-tile--02 .pnp-four-tag,
 .pnp-four-tile--04 .pnp-four-tag {
-  color: #FF5252;
+  color: #FF5256;
 }
 .pnp-four-hub {
   position: absolute;
@@ -6848,7 +6848,7 @@ html[dir=rtl] .pnp-marquee {
   width: 132px;
   height: 132px;
   border-radius: 50%;
-  background: #4C00FF;
+  background: #4C02F9;
   color: #ffffff;
   display: flex;
   flex-direction: column;
@@ -6935,13 +6935,13 @@ html[dir=rtl] .pnp-marquee {
   width: 14px;
   height: 8px;
   border-radius: 6px 6px 0 0;
-  background: #4C00FF;
-  box-shadow: 26px 0 0 #4C00FF, 52px 0 0 #4C00FF;
+  background: #4C02F9;
+  box-shadow: 26px 0 0 #4C02F9, 52px 0 0 #4C02F9;
 }
 .pnp-four-tile--02::before,
 .pnp-four-tile--04::before {
-  background: #FF5252;
-  box-shadow: 26px 0 0 #FF5252, 52px 0 0 #FF5252;
+  background: #FF5256;
+  box-shadow: 26px 0 0 #FF5256, 52px 0 0 #FF5256;
 }
 .pnp-four-tile--02::before,
 .pnp-four-tile--04::before {
@@ -7074,7 +7074,7 @@ html[dir=rtl] .pnp-marquee {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #ff5252;
+  background: #ff5256;
   margin-right: 8px;
 }
 .pnp-bk {
@@ -7113,23 +7113,23 @@ html[dir=rtl] .pnp-marquee {
   height: 22px;
   border-radius: 50%;
   background: #efe9ff;
-  color: #4c00ff;
+  color: #4c02f9;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   font-size: 11px;
 }
 .pnp-bk-steps li.is-now {
-  color: #4c00ff;
-  border-top-color: #4c00ff;
+  color: #4c02f9;
+  border-top-color: #4c02f9;
 }
 .pnp-bk-steps li.is-now span,
 .pnp-bk-steps li.is-done span {
-  background: #4c00ff;
+  background: #4c02f9;
   color: #fff;
 }
 .pnp-bk-steps li.is-done {
-  color: #4c00ff;
+  color: #4c02f9;
   border-top-color: #b79cff;
 }
 .pnp-bk-h {
@@ -7177,7 +7177,7 @@ html[dir=rtl] .pnp-marquee {
 .pnp-bk-f input:focus,
 .pnp-bk-f textarea:focus {
   outline: none;
-  border-color: #4c00ff;
+  border-color: #4c02f9;
   box-shadow: 0 0 0 3px rgba(76, 0, 255, 0.12);
 }
 .pnp-bk-wide {
@@ -7204,7 +7204,7 @@ html[dir=rtl] .pnp-marquee {
   font-family: "Comfortaa", sans-serif;
   font-size: 12.5px;
   font-weight: 600;
-  color: #4c00ff;
+  color: #4c02f9;
   background: #f6f2ff;
   border: 1.5px solid #e1d6ff;
   border-radius: 999px;
@@ -7212,8 +7212,8 @@ html[dir=rtl] .pnp-marquee {
   cursor: pointer;
 }
 .pnp-bk-chips button.is-on {
-  background: #4c00ff;
-  border-color: #4c00ff;
+  background: #4c02f9;
+  border-color: #4c02f9;
   color: #fff;
 }
 .pnp-bk-nav {
@@ -7232,7 +7232,7 @@ html[dir=rtl] .pnp-marquee {
   font-family: "Comfortaa", sans-serif;
   font-size: 14px;
   font-weight: 700;
-  background: #4c00ff;
+  background: #4c02f9;
   color: #fff;
   text-decoration: none;
   border: 0;
@@ -7252,7 +7252,7 @@ html[dir=rtl] .pnp-marquee {
   font-weight: 600;
   background: none;
   border: 1.5px solid #e1d6ff;
-  color: #4c00ff;
+  color: #4c02f9;
   border-radius: 999px;
   padding: 11px 24px;
   cursor: pointer;
@@ -7294,7 +7294,7 @@ html[dir=rtl] .pnp-marquee {
 }
 .pnp-bk-check input {
   margin-top: 3px;
-  accent-color: #4c00ff;
+  accent-color: #4c02f9;
 }
 @media (max-width: 700px) {
   .pnp-bk-card {
@@ -7408,14 +7408,14 @@ body {
   background: #d9cbff;
 }
 .pnp-zbar i:first-child {
-  background: #FF5252;
+  background: #FF5256;
 }
 .pnp-zbar span {
   margin-left: .6em;
   font-family: "Comfortaa", sans-serif;
   font-weight: 700;
   font-size: .9em;
-  color: #4c00ff;
+  color: #4c02f9;
 }
 .pnp-zgrid {
   position: relative;
@@ -7489,7 +7489,7 @@ body {
 .pnp-zviz b {
   flex: 1;
   border-radius: .3em;
-  background: #4c00ff;
+  background: #4c02f9;
   opacity: .85;
   transform-origin: bottom;
   animation: pnp-zbar 3.2s ease-in-out infinite;
@@ -7511,7 +7511,7 @@ body {
 }
 .pnp-zp--2 .pnp-zviz b,
 .pnp-zp--4 .pnp-zviz b {
-  background: #FF5252;
+  background: #FF5256;
 }
 .pnp-zhub {
   position: absolute;
@@ -7521,7 +7521,7 @@ body {
   width: 7.4em;
   height: 7.4em;
   border-radius: 50%;
-  background: #4c00ff;
+  background: #4c02f9;
   color: #fff;
   border: .4em solid #fff;
   display: flex;
@@ -7765,16 +7765,16 @@ body {
   padding: 20px 10px;
   border-radius: 50% / 40%;
   background: #f6f2ff;
-  border: 2px solid #4c00ff;
-  color: #4c00ff;
+  border: 2px solid #4c02f9;
+  color: #4c02f9;
   font-family: "Comfortaa", sans-serif;
   text-align: center;
   box-shadow: inset 0 0 0 5px #fff, inset 0 0 0 6.5px #d9cbff;
 }
 .pnp-seal--red {
   background: #fff3f3;
-  border-color: #FF5252;
-  color: #FF5252;
+  border-color: #FF5256;
+  color: #FF5256;
   box-shadow: inset 0 0 0 5px #fff, inset 0 0 0 6.5px #ffd6d6;
 }
 .pnp-seal strong {
@@ -7824,12 +7824,12 @@ body {
   top: 5px;
   width: 6px;
   height: 11px;
-  border: solid #4c00ff;
+  border: solid #4c02f9;
   border-width: 0 2.5px 2.5px 0;
   transform: rotate(45deg);
 }
 .pnp-offer-card--red .pnp-ticks li::before {
-  border-color: #FF5252;
+  border-color: #FF5256;
 }
 .pnp-integrated {
   max-width: 760px;
@@ -7867,7 +7867,7 @@ body {
   align-items: center;
   gap: 12px;
   padding: 12px 18px;
-  background: #4C00FF;
+  background: #4C02F9;
   color: #fff;
 }
 .pnp-dash-head img {
@@ -7887,7 +7887,7 @@ body {
   font-size: 11px;
   padding: 4px 10px;
   border-radius: 999px;
-  background: #FF5252;
+  background: #FF5256;
   font-weight: 700;
 }
 .pnp-dash-kpis {
@@ -7973,11 +7973,11 @@ body {
 }
 .pnp-dash-li u {
   text-decoration: none;
-  color: #4C00FF;
+  color: #4C02F9;
   font-weight: 700;
 }
 .pnp-dash-li u.is-red {
-  color: #FF5252;
+  color: #FF5256;
 }
 @media (max-width: 600px) {
   .pnp-dash {
@@ -8140,13 +8140,13 @@ body {
   align-items: center;
   gap: 10px;
   padding: 14px 20px;
-  background: #4C00FF;
+  background: #4C02F9;
   color: #fff;
   font-size: 14px;
 }
 .pnp-wm-top span {
   font-size: 11px;
-  background: #FF5252;
+  background: #FF5256;
   padding: 4px 10px;
   border-radius: 999px;
   font-weight: 700;
@@ -8182,11 +8182,11 @@ body {
 }
 .pnp-wm-pocket strong {
   font-size: 16px;
-  color: #4C00FF;
+  color: #4C02F9;
   margin-top: 6px;
 }
 .pnp-wm-pocket--red strong {
-  color: #FF5252;
+  color: #FF5256;
 }
 .pnp-wm-rule {
   margin: 8px 16px;
@@ -8261,7 +8261,7 @@ body {
 .pnp-wp-h1 em {
   font-style: normal;
   font-weight: 700;
-  color: #4C00FF;
+  color: #4C02F9;
 }
 .pnp-wp-sub {
   font-size: 17px;
@@ -8277,7 +8277,7 @@ body {
   margin: 0 0 20px;
 }
 .pnp-wp-built b {
-  color: #4C00FF;
+  color: #4C02F9;
   margin-right: 6px;
 }
 .pnp-wp-ctas {
@@ -8311,7 +8311,7 @@ body {
   font-size: 10.5px;
   letter-spacing: .12em;
   text-transform: uppercase;
-  color: #4C00FF;
+  color: #4C02F9;
   font-weight: 700;
   margin-bottom: 4px;
 }
@@ -8382,7 +8382,7 @@ body {
   display: inline-block;
   font-size: 12px;
   font-weight: 700;
-  color: #FF5252;
+  color: #FF5256;
   margin-bottom: 8px;
 }
 .pnp-wp-rows > div,
@@ -8470,7 +8470,7 @@ body {
 }
 .pnp-wp-chips span {
   font-size: 12px;
-  color: #4C00FF;
+  color: #4C02F9;
   border: 1px solid #d9cfff;
   background: #fff;
   border-radius: 999px;
@@ -8551,7 +8551,7 @@ body {
   width: 9px;
   height: 9px;
   border-radius: 50%;
-  background: #FF5252;
+  background: #FF5256;
 }
 .pnp-wp-win-bar i:nth-child(2) {
   background: #f5b942;
@@ -8579,7 +8579,7 @@ body {
   border-radius: 10px;
   padding: 10px;
   background: #211c33;
-  border-left: 3px solid #4C00FF;
+  border-left: 3px solid #4C02F9;
   display: flex;
   flex-direction: column;
   gap: 2px;
@@ -8603,7 +8603,7 @@ body {
   border-color: #f5b942;
 }
 .pnp-wp-pkc--d {
-  border-color: #FF5252;
+  border-color: #FF5256;
 }
 .pnp-wp-rule {
   margin-top: 12px;
@@ -8628,7 +8628,7 @@ body {
   margin-bottom: 12px;
 }
 .pnp-wp-ph-top span:last-child {
-  background: #4C00FF;
+  background: #4C02F9;
   border-radius: 50%;
   width: 24px;
   height: 24px;
@@ -8664,7 +8664,7 @@ body {
   justify-content: space-between;
   font-size: 12px;
   margin-bottom: 10px;
-  border-left: 3px solid #4C00FF;
+  border-left: 3px solid #4C02F9;
 }
 .pnp-wp-acts {
   display: grid;
@@ -8966,8 +8966,8 @@ body {
   background:
     linear-gradient(
       90deg,
-      #4C00FF 0%,
-      #FF5252 100%);
+      #4C02F9 0%,
+      #FF5256 100%);
 }
 .pnp-flow-col {
   position: relative;
@@ -8981,7 +8981,7 @@ body {
   width: 62px;
   height: 62px;
   border-radius: 50%;
-  background: #4C00FF;
+  background: #4C02F9;
   color: #fff;
   border: 5px solid #fff;
   box-shadow: 0 8px 22px rgba(76, 0, 255, 0.28);
@@ -8999,7 +8999,7 @@ body {
   background: #c23fa0;
 }
 .pnp-flow-col--04 .pnp-flow-node {
-  background: #FF5252;
+  background: #FF5256;
   box-shadow: 0 8px 22px rgba(255, 82, 82, 0.3);
 }
 .pnp-flow-card {
@@ -9009,7 +9009,7 @@ body {
   padding: 46px 24px 28px;
   background: #ffffff;
   border: 1px solid #ece7f7;
-  border-top: 5px solid #4C00FF;
+  border-top: 5px solid #4C02F9;
   border-radius: 18px;
   box-shadow: 0 12px 30px rgba(20, 0, 80, 0.07);
   text-align: center;
@@ -9024,7 +9024,7 @@ body {
   border-top-color: #c23fa0;
 }
 .pnp-flow-col--04 .pnp-flow-card {
-  border-top-color: #FF5252;
+  border-top-color: #FF5256;
 }
 .pnp-flow-card .pnp-icon {
   width: 54px;
@@ -9045,11 +9045,11 @@ body {
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #4C00FF;
+  color: #4C02F9;
   margin: 0 0 14px;
 }
 .pnp-flow-col--04 .pnp-flow-tag {
-  color: #FF5252;
+  color: #FF5256;
 }
 .pnp-flow-detail {
   font-size: 15.5px;
@@ -9074,7 +9074,7 @@ body {
   font-size: 16px;
 }
 .pnp-flow-bar-num {
-  background: #4C00FF;
+  background: #4C02F9;
   border-radius: 50%;
   width: 34px;
   height: 34px;
@@ -9084,7 +9084,7 @@ body {
   font-weight: 700;
 }
 .pnp-flow-bar strong {
-  color: #FF5252;
+  color: #FF5256;
   font-size: 18px;
 }
 @media (max-width: 1000px) and (min-width: 701px) {
@@ -9118,8 +9118,8 @@ body {
     background:
       linear-gradient(
         180deg,
-        #4C00FF,
-        #FF5252);
+        #4C02F9,
+        #FF5256);
   }
   .pnp-flow-col {
     align-items: stretch;
@@ -9149,7 +9149,7 @@ body {
   position: relative;
   margin-top: 22px;
   padding: 64px 28px 32px;
-  border: 2px solid #4C00FF;
+  border: 2px solid #4C02F9;
   border-radius: 30px;
   background:
     linear-gradient(
@@ -9163,7 +9163,7 @@ body {
   left: 50%;
   transform: translateX(-50%);
   white-space: nowrap;
-  background: #4C00FF;
+  background: #4C02F9;
   color: #fff;
   font-family: "Comfortaa", sans-serif;
   font-weight: 700;
@@ -9224,13 +9224,13 @@ body {
   border-radius: 30px;
   padding: 34px 40px;
   color: #ffffff;
-  background: #4C00FF;
+  background: #4C02F9;
   display: flex;
   align-items: center;
 }
 .pnp-quad-card--02,
 .pnp-quad-card--03 {
-  background: #FF5252;
+  background: #FF5256;
 }
 .pnp-quad-card--01,
 .pnp-quad-card--03 {
@@ -9324,7 +9324,7 @@ body {
   font-size: 92px;
   line-height: 88px;
   font-weight: 700;
-  color: #4C00FF;
+  color: #4C02F9;
 }
 .pnp-quad-hub-sub {
   font-size: 14px;
@@ -9333,7 +9333,7 @@ body {
 }
 .pnp-quad-hub-big {
   font-size: 20px;
-  color: #FF5252;
+  color: #FF5256;
   line-height: 24px;
 }
 @media (max-width: 1000px) {
@@ -9443,7 +9443,7 @@ body {
     border-bottom-color: rgba(255, 255, 255, 0.16);
   }
   .pnp-brand img {
-    height: 22px;
+    height: 27px;
   }
   .pnp-header .pnp-nav a,
   .pnp-header .pnp-nav .pnp-navbtn {
@@ -9794,7 +9794,7 @@ body {
     display: block;
     font-size: 13px;
     font-weight: 700;
-    color: #4c00ff !important;
+    color: #4c02f9 !important;
     padding: 8px 0 2px 0;
     border-top: 0;
   }
@@ -9853,7 +9853,7 @@ body {
   border: 0;
   padding: 0;
   border-radius: 0;
-  color: #4c00ff;
+  color: #4c02f9;
   font-size: 11.5px;
   font-weight: 700;
   letter-spacing: 0.15em;
@@ -9865,7 +9865,7 @@ body {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #4c00ff;
+  background: #4c02f9;
   box-shadow: 0 0 0 4px rgba(76, 0, 255, 0.13);
   flex: none;
 }
@@ -9889,13 +9889,13 @@ body {
   background:
     linear-gradient(
       96deg,
-      #4c00ff 6%,
+      #4c02f9 6%,
       #8a5cff 68%,
-      #ff5252 106%);
+      #ff5256 106%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  color: #4c00ff;
+  color: #4c02f9;
   padding-bottom: 0.06em;
 }
 .pnp-hero--split .pnp-sub {
@@ -9919,7 +9919,7 @@ body {
   background:
     linear-gradient(
       96deg,
-      #4c00ff 0%,
+      #4c02f9 0%,
       #7a2bff 100%);
   color: #ffffff;
   font-size: 15px;
@@ -9943,8 +9943,8 @@ body {
   transition: border-color 0.18s ease, color 0.18s ease;
 }
 .pnp-hero--split .pnp-cta-ghost:hover {
-  border-color: #4c00ff;
-  color: #4c00ff;
+  border-color: #4c02f9;
+  color: #4c02f9;
 }
 .pnp-hero--split .pnp-hero-visual--split {
   position: relative;
@@ -10006,7 +10006,7 @@ body {
 }
 .pnp-app-nav.is-on {
   background: #f0e9ff;
-  color: #4c00ff;
+  color: #4c02f9;
   font-weight: 700;
 }
 .pnp-app-main {
@@ -10044,7 +10044,7 @@ body {
   padding: 4px 8px;
   border-radius: 999px;
   background: #efe9ff;
-  color: #4c00ff;
+  color: #4c02f9;
   white-space: nowrap;
 }
 .pnp-app-body {
@@ -10205,7 +10205,7 @@ body {
   height: 26px;
   border-radius: 8px;
   background: #efe9ff;
-  color: #4c00ff;
+  color: #4c02f9;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -10217,7 +10217,7 @@ body {
 }
 .pnp-flt-ic--red {
   background: #ffecec;
-  color: #ff5252;
+  color: #ff5256;
 }
 .pnp-flt-ic--soft {
   background: #f4f0ff;
@@ -10372,7 +10372,7 @@ body {
   display: block;
 }
 .pnp-hero.pnp-hero--split {
-  background: #4c00ff;
+  background: #4c02f9;
 }
 .pnp-hero--split .pnp-hero-glow {
   background:
@@ -10387,7 +10387,7 @@ body {
     linear-gradient(
       180deg,
       #5a14ff 0%,
-      #4c00ff 70%);
+      #4c02f9 70%);
 }
 .pnp-hero--split .pnp-hero-glow .pnp-plusbg {
   opacity: 0.6;
@@ -10396,7 +10396,7 @@ body {
   color: #ffffff;
 }
 .pnp-hero--split .pnp-eyebrow::before {
-  background: #FF5252;
+  background: #FF5256;
   box-shadow: 0 0 0 4px rgba(255, 82, 82, 0.28);
 }
 .pnp-hero--split .pnp-h1 {
@@ -10412,7 +10412,7 @@ body {
 }
 .pnp-hero--split .pnp-cta {
   background: #ffffff;
-  color: #4c00ff;
+  color: #4c02f9;
   box-shadow: 0 16px 32px -14px rgba(10, 0, 60, 0.55);
 }
 .pnp-hero--split .pnp-cta:hover {
@@ -10428,7 +10428,7 @@ body {
   background: rgba(255, 255, 255, 0.1);
 }
 .pnp-header--home:not(.is-solid) {
-  background: #4c00ff;
+  background: #4c02f9;
   border-bottom-color: rgba(255, 255, 255, 0.16);
 }
 .pnp-header--home:not(.is-solid) .pnp-logo-light {
@@ -10443,7 +10443,7 @@ body {
 }
 .pnp-header--home:not(.is-solid) .pnp-cta-header {
   background: #ffffff;
-  color: #4c00ff;
+  color: #4c02f9;
 }
 .pnp-header--home:not(.is-solid) .pnp-burger span {
   background: #ffffff;
@@ -10489,7 +10489,7 @@ body {
   }
   .pnp-mega-cat.is-active {
     background: #efe8ff;
-    color: #4c00ff;
+    color: #4c02f9;
   }
   .pnp-mega-chev {
     width: 7px;
@@ -10553,7 +10553,7 @@ body {
     color: #ffffff;
   }
   .pnp-mega-cat.is-active .pnp-mega-chev {
-    color: #FF5252;
+    color: #FF5256;
   }
   .pnp-mega-panes {
     padding-left: 46px;
@@ -10564,7 +10564,7 @@ body {
   .pnp-header .pnp-nav .pnp-mega-col .pnp-mega-title {
     color: #ffffff;
     font-size: 15px;
-    border-bottom: 2px solid #FF5252;
+    border-bottom: 2px solid #FF5256;
     margin-bottom: 18px;
   }
   .pnp-header .pnp-nav .pnp-mega-item {
@@ -10664,7 +10664,7 @@ html[dir=rtl] .pnp-mega-chev {
   color: #d9c9ff;
 }
 .pnp-header.is-solid .pnp-lang-btn:hover {
-  color: #4c00ff;
+  color: #4c02f9;
 }
 .pnp-lang-code {
   white-space: nowrap;
@@ -10710,11 +10710,11 @@ html[dir=rtl] .pnp-lang-menu {
 }
 .pnp-lang-item:hover {
   background: #f6f2ff;
-  color: #4c00ff;
+  color: #4c02f9;
 }
 .pnp-lang-item.is-on {
   background: #f6f2ff;
-  color: #4c00ff;
+  color: #4c02f9;
 }
 .pnp-lang-tick {
   font-size: 12px;
@@ -10797,7 +10797,7 @@ html[dir=rtl] .pnp-ticker-track {
   display: block;
   aspect-ratio: 1200 / 630;
   overflow: hidden;
-  background: #4C00FF;
+  background: #4C02F9;
 }
 .pnp-ins-thumb img {
   width: 100%;
@@ -10971,7 +10971,7 @@ html[dir=rtl] .pnp-ins-meta {
   font-size: 14px;
 }
 .pnp-art-back a {
-  color: #4C00FF;
+  color: #4C02F9;
 }
 @media (max-width: 1100px) {
   .pnp-ins-grid {
@@ -10991,12 +10991,12 @@ html[dir=rtl] .pnp-ins-meta {
   text-align: start;
 }
 .pnp-art .pnp-cta {
-  background: #4C00FF;
+  background: #4C02F9;
   color: #ffffff;
   box-shadow: 0 10px 24px rgba(76, 0, 255, 0.22);
 }
 .pnp-art .pnp-cta-ghost {
-  color: #4C00FF;
+  color: #4C02F9;
   border-color: #d9d0ff;
 }
 .pnp-art .pnp-ctas {
@@ -11043,7 +11043,7 @@ html[dir=rtl] .pnp-ins-card .pnp-arrow {
   margin-inline-start: 4px;
 }
 .pnp-ins-card .pnp-more {
-  color: #4C00FF;
+  color: #4C02F9;
   font-weight: 600;
   font-size: 14px;
 }
@@ -11109,7 +11109,7 @@ html.pnp-narrow .pnp-header {
   padding: 12px var(--file-pad-x, 24px);
 }
 html.pnp-narrow .pnp-brand img {
-  height: 20px;
+  height: 24px;
 }
 html.pnp-narrow .pnp-cta-header {
   padding: 9px 15px;
@@ -11354,7 +11354,7 @@ html.pnp-narrow .pnp-header .pnp-nav .pnp-mega-all {
   display: block;
   font-size: 13px;
   font-weight: 700;
-  color: #4c00ff !important;
+  color: #4c02f9 !important;
   padding: 8px 0 2px 0;
   border-top: 0;
 }
@@ -11573,8 +11573,8 @@ html.pnp-narrow .pnp-flow-row::before {
   background:
     linear-gradient(
       180deg,
-      #4C00FF,
-      #FF5252);
+      #4C02F9,
+      #FF5256);
 }
 html.pnp-narrow .pnp-flow-col {
   align-items: stretch;
@@ -11860,17 +11860,17 @@ html.pnp-narrow .pnp-section-head {
 }
 .pnp-header.is-solid .pnp-search-btn {
   background: #f2edff;
-  color: #4c00ff;
+  color: #4c02f9;
 }
 .pnp-header.is-solid .pnp-search-btn:hover {
   background: #e7dcff;
 }
 .pnp-search-btn.is-open {
-  background: #4c00ff;
+  background: #4c02f9;
   color: #ffffff;
 }
 .pnp-header.is-solid .pnp-search-btn.is-open {
-  background: #4c00ff;
+  background: #4c02f9;
   color: #ffffff;
 }
 .pnp-search {
@@ -11903,7 +11903,7 @@ html.pnp-narrow .pnp-section-head {
     background 0.2s ease;
 }
 .pnp-search-field:focus-within {
-  border-color: #4c00ff;
+  border-color: #4c02f9;
   background: #ffffff;
   box-shadow: 0 0 0 4px rgba(76, 0, 255, 0.10);
 }
@@ -11935,7 +11935,7 @@ html.pnp-narrow .pnp-section-head {
   border: 0;
   border-radius: 10px;
   background: #f0ecf9;
-  color: #4c00ff;
+  color: #4c02f9;
   cursor: pointer;
 }
 .pnp-search-clear:hover {
@@ -11970,7 +11970,7 @@ html.pnp-narrow .pnp-section-head {
 }
 .pnp-search-hit:hover .pnp-search-hit-title,
 .pnp-search-hit.is-active .pnp-search-hit-title {
-  color: #4c00ff;
+  color: #4c02f9;
 }
 .pnp-search-hit-meta {
   flex: none;
@@ -12088,4 +12088,13 @@ html.pnp-narrow .pnp-section-head {
   font-display: swap;
   src: url("/fonts/comfortaa-latin.woff2") format("woff2");
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* English hero headline: cap at 52px so "MODULAR BY DESIGN." and
+   "SERIOUS BY DEFAULT." each sit on one line in the 610px copy column.
+   Arabic stays at 56px; it already fits. Desktop only. (Dec 16, 2026) */
+@media (min-width: 1200px) {
+  html[lang=en] .pnp-hero--split .pnp-h1 {
+    font-size: clamp(34px, 4vw, 52px);
+  }
 }

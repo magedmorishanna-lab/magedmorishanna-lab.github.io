@@ -12520,13 +12520,13 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("line", { x1: "71.5", y1: "78.0", x2: "168.5", y2: "134.0", stroke: "#C9B8FF", strokeWidth: "1", strokeLinecap: "round" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("line", { x1: "192.7", y1: "92.0", x2: "95.8", y2: "148.0", stroke: "#C9B8FF", strokeWidth: "1", strokeLinecap: "round" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("line", { x1: "47.3", y1: "92.0", x2: "144.2", y2: "148.0", stroke: "#C9B8FF", strokeWidth: "1", strokeLinecap: "round" }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "50.7,84.0 76.7,99.0 76.7,119.0 50.7,104.0", fill: "#4C00FF" }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "50.7,84.0 76.7,99.0 76.7,119.0 50.7,104.0", fill: "#4C02F9" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "102.7,84.0 76.7,99.0 76.7,119.0 102.7,104.0", fill: "#3600C9" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "76.7,69.0 102.7,84.0 76.7,99.0 50.7,84.0", fill: "#7B4DFF" }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "146.0,97.0 170.2,111.0 170.2,125.0 146.0,111.0", fill: "#FF5252" }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "146.0,97.0 170.2,111.0 170.2,125.0 146.0,111.0", fill: "#FF5256" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "194.5,97.0 170.2,111.0 170.2,125.0 194.5,111.0", fill: "#D63C3C" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "170.2,83.0 194.5,97.0 170.2,111.0 146.0,97.0", fill: "#FF9A9A" }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M128.7,4.0 l34,8 v34 c0,26 -17,38 -34,46 c-17,-8 -34,-20 -34,-46 v-34 z", fill: "#4C00FF" }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M128.7,4.0 l34,8 v34 c0,26 -17,38 -34,46 c-17,-8 -34,-20 -34,-46 v-34 z", fill: "#4C02F9" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M128.7,4.0 l34,8 v34 c0,26 -17,38 -34,46 z", fill: "#3600C9" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M111.7,40.0 l11,11 l20,-22", fill: "none", stroke: "#fff", strokeWidth: "7", strokeLinecap: "round", strokeLinejoin: "round" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("rect", { x: "164.2", y: "79.0", width: "12", height: "9", rx: "2", fill: "#fff" }),
@@ -12552,17 +12552,17 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "87.1,88.0 104.4,98.0 95.8,103.0 78.4,93.0", fill: "#FFD7D7" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "66.3,78.0 135.6,118.0 135.6,123.0 66.3,83.0", fill: "#D63C3C" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "178.9,93.0 135.6,118.0 135.6,123.0 178.9,98.0", fill: "#D63C3C" }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "109.6,53.0 178.9,93.0 135.6,118.0 66.3,78.0", fill: "#FF5252" }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "109.6,53.0 178.9,93.0 135.6,118.0 66.3,78.0", fill: "#FF5256" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "97.5,60.0 166.8,100.0 158.1,105.0 88.8,65.0", fill: "#B72E2E" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "87.1,74.0 104.4,84.0 95.8,89.0 78.4,79.0", fill: "#EADFFF" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "66.3,64.0 135.6,104.0 135.6,109.0 66.3,69.0", fill: "#C9B8FF" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "178.9,79.0 135.6,104.0 135.6,109.0 178.9,84.0", fill: "#C9B8FF" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "109.6,39.0 178.9,79.0 135.6,104.0 66.3,64.0", fill: "#FFFFFF" }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "97.5,46.0 166.8,86.0 158.1,91.0 88.8,51.0", fill: "#4C00FF" }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "97.5,46.0 166.8,86.0 158.1,91.0 88.8,51.0", fill: "#4C02F9" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "87.1,60.0 104.4,70.0 95.8,75.0 78.4,65.0", fill: "#EADFFF" }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M108.4,148.5 A15.9,9.9 0 0 0 140.3,148.5 L140.3,142.5 A15.9,9.9 0 0 1 108.4,142.5 Z", fill: "#FF5252" }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M108.4,148.5 A15.9,9.9 0 0 0 140.3,148.5 L140.3,142.5 A15.9,9.9 0 0 1 108.4,142.5 Z", fill: "#FF5256" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("ellipse", { cx: "124.3", cy: "142.5", rx: "15.9", ry: "9.9", fill: "#FFB3B3" }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M108.4,142.5 A15.9,9.9 0 0 0 140.3,142.5 L140.3,136.5 A15.9,9.9 0 0 1 108.4,136.5 Z", fill: "#FF5252" }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M108.4,142.5 A15.9,9.9 0 0 0 140.3,142.5 L140.3,136.5 A15.9,9.9 0 0 1 108.4,136.5 Z", fill: "#FF5256" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("ellipse", { cx: "124.3", cy: "136.5", rx: "15.9", ry: "9.9", fill: "#FFB3B3" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M108.4,136.5 A15.9,9.9 0 0 0 140.3,136.5 L140.3,130.5 A15.9,9.9 0 0 1 108.4,130.5 Z", fill: "#FF8585" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("ellipse", { cx: "124.3", cy: "130.5", rx: "15.9", ry: "9.9", fill: "#FFD0D0" })
@@ -12579,20 +12579,20 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("line", { x1: "71.5", y1: "78.0", x2: "168.5", y2: "134.0", stroke: "#C9B8FF", strokeWidth: "1", strokeLinecap: "round" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("line", { x1: "192.7", y1: "92.0", x2: "95.8", y2: "148.0", stroke: "#C9B8FF", strokeWidth: "1", strokeLinecap: "round" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("line", { x1: "47.3", y1: "92.0", x2: "144.2", y2: "148.0", stroke: "#C9B8FF", strokeWidth: "1", strokeLinecap: "round" }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "57.6,76.0 85.4,92.0 85.4,108.0 57.6,92.0", fill: "#4C00FF" }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "57.6,76.0 85.4,92.0 85.4,108.0 57.6,92.0", fill: "#4C02F9" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "113.1,76.0 85.4,92.0 85.4,108.0 113.1,92.0", fill: "#3600C9" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "85.4,60.0 113.1,76.0 85.4,92.0 57.6,76.0", fill: "#7B4DFF" }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "88.8,78.0 116.5,94.0 116.5,126.0 88.8,110.0", fill: "#4C00FF" }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "88.8,78.0 116.5,94.0 116.5,126.0 88.8,110.0", fill: "#4C02F9" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "144.2,78.0 116.5,94.0 116.5,126.0 144.2,110.0", fill: "#3600C9" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "116.5,62.0 144.2,78.0 116.5,94.0 88.8,78.0", fill: "#7B4DFF" }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "119.1,85.5 150.3,103.5 150.3,149.5 119.1,131.5", fill: "#FF5252" }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "119.1,85.5 150.3,103.5 150.3,149.5 119.1,131.5", fill: "#FF5256" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "181.5,85.5 150.3,103.5 150.3,149.5 181.5,131.5", fill: "#D63C3C" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "150.3,67.5 181.5,85.5 150.3,103.5 119.1,85.5", fill: "#FF9A9A" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M81.0,71.5 L115.7,73.5 L150.3,81.5", fill: "none", stroke: "#fff", strokeWidth: "3", strokeLinecap: "round", strokeLinejoin: "round", strokeDasharray: "1 7" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("line", { x1: "150.3", y1: "85.5", x2: "150.3", y2: "47.5", stroke: "#fff", strokeWidth: "3", strokeLinecap: "round" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "150.3,47.5 172.3,54.5 150.3,61.5", fill: "#FFD0D0" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "50.7,96.0 71.5,108.0 50.7,120.0 29.9,108.0", fill: "#D6C9FF" }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("ellipse", { cx: "50.7", cy: "108.0", rx: "9.0", ry: "5.6", fill: "#4C00FF" }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("ellipse", { cx: "50.7", cy: "108.0", rx: "9.0", ry: "5.6", fill: "#4C02F9" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("ellipse", { cx: "50.7", cy: "108.0", rx: "4.5", ry: "2.8", fill: "#FFFFFF" })
     ] });
   }
@@ -12616,10 +12616,10 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "50.7,59.0 137.3,109.0 137.3,114.0 50.7,64.0", fill: "#C9B8FF" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "189.3,79.0 137.3,109.0 137.3,114.0 189.3,84.0", fill: "#C9B8FF" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "102.7,29.0 189.3,79.0 137.3,109.0 50.7,59.0", fill: "#FFFFFF" }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "102.7,41.0 146.0,66.0 140.8,69.0 97.5,44.0", fill: "#4C00FF" }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "90.6,48.0 120.0,65.0 114.8,68.0 85.4,51.0", fill: "#FF5252" }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "102.7,41.0 146.0,66.0 140.8,69.0 97.5,44.0", fill: "#4C02F9" }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "90.6,48.0 120.0,65.0 114.8,68.0 85.4,51.0", fill: "#FF5256" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("polygon", { points: "78.4,55.0 116.5,77.0 111.3,80.0 73.2,58.0", fill: "#7B4DFF" }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("rect", { x: "106.7", y: "65.0", width: "44", height: "30", rx: "9", fill: "#FF5252" }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("rect", { x: "106.7", y: "65.0", width: "44", height: "30", rx: "9", fill: "#FF5256" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M120.7,72.0 l-7,6 7,6 M136.7,72.0 l7,6 -7,6 M131.7,68.0 l-4,14", fill: "none", stroke: "#fff", strokeWidth: "3", strokeLinecap: "round", strokeLinejoin: "round", transform: "translate(0,-2)" })
     ] });
   }
@@ -13283,7 +13283,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "Topics": "\u0627\u0644\u0645\u0648\u0636\u0648\u0639\u0627\u062A",
     "Not specified": "\u063A\u064A\u0631 \u0645\u062D\u062F\u062F",
     "Notes": "\u0645\u0644\u0627\u062D\u0638\u0627\u062A",
-    "I understand this opens my email app with these details ready to send to maged@plugnplay-solutions.com. Nothing is sent until I press send there.": "\u0623\u0641\u0647\u0645 \u0623\u0646 \u0647\u0630\u0627 \u064A\u0641\u062A\u062D \u062A\u0637\u0628\u064A\u0642 \u0627\u0644\u0628\u0631\u064A\u062F \u0644\u062F\u064A\u0651 \u0648\u0647\u0630\u0647 \u0627\u0644\u0628\u064A\u0627\u0646\u0627\u062A \u062C\u0627\u0647\u0632\u0629 \u0644\u0644\u0625\u0631\u0633\u0627\u0644 \u0625\u0644\u0649 maged@plugnplay-solutions.com\u060C \u0648\u0644\u0627 \u064A\u064F\u0631\u0633\u0644 \u0634\u064A\u0621 \u062D\u062A\u0649 \u0623\u0636\u063A\u0637 \u0625\u0631\u0633\u0627\u0644 \u0647\u0646\u0627\u0643.",
+    "I understand this opens my email app with these details ready to send to maged@modullars.com. Nothing is sent until I press send there.": "\u0623\u0641\u0647\u0645 \u0623\u0646 \u0647\u0630\u0627 \u064A\u0641\u062A\u062D \u062A\u0637\u0628\u064A\u0642 \u0627\u0644\u0628\u0631\u064A\u062F \u0644\u062F\u064A\u0651 \u0648\u0647\u0630\u0647 \u0627\u0644\u0628\u064A\u0627\u0646\u0627\u062A \u062C\u0627\u0647\u0632\u0629 \u0644\u0644\u0625\u0631\u0633\u0627\u0644 \u0625\u0644\u0649 maged@modullars.com\u060C \u0648\u0644\u0627 \u064A\u064F\u0631\u0633\u0644 \u0634\u064A\u0621 \u062D\u062A\u0649 \u0623\u0636\u063A\u0637 \u0625\u0631\u0633\u0627\u0644 \u0647\u0646\u0627\u0643.",
     "Open email to send": "\u0627\u0641\u062A\u062D \u0627\u0644\u0628\u0631\u064A\u062F \u0644\u0644\u0625\u0631\u0633\u0627\u0644",
     "General enquiry": "\u0627\u0633\u062A\u0641\u0633\u0627\u0631 \u0639\u0627\u0645",
     "Client software": "\u0628\u0631\u0645\u062C\u064A\u0627\u062A \u0627\u0644\u0639\u0645\u0644\u0627\u0621",
@@ -14117,7 +14117,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "Local incumbent wallet": "\u0645\u062D\u0641\u0638\u0629 \u0645\u062D\u0644\u064A\u0629 \u0642\u0627\u0626\u0645\u0629",
     "Many incumbents ship a single cash balance. Multipocket types are the default model here.": "\u0643\u062B\u064A\u0631 \u0645\u0646 \u0627\u0644\u0645\u062D\u0627\u0641\u0638 \u0627\u0644\u0642\u0627\u0626\u0645\u0629 \u062A\u064F\u0637\u0644\u0642 \u0631\u0635\u064A\u062F\u064B\u0627 \u0646\u0642\u062F\u064A\u064B\u0627 \u0648\u0627\u062D\u062F\u064B\u0627. \u0648\u0647\u0646\u0627 \u0627\u0644\u0623\u0646\u0648\u0627\u0639 \u0645\u062A\u0639\u062F\u062F\u0629 \u0627\u0644\u0645\u062D\u0627\u0641\u0638 \u0647\u064A \u0627\u0644\u0646\u0645\u0648\u0630\u062C \u0627\u0644\u0627\u0641\u062A\u0631\u0627\u0636\u064A.",
     "Global wallet SaaS": "\u0645\u062D\u0641\u0638\u0629 SaaS \u0639\u0627\u0644\u0645\u064A\u0629",
-    "Global wallets often assume their payout network. plugnplay Wallet is designed to sit with your bank rails, QR partners, and settlement exports.": "\u0627\u0644\u0645\u062D\u0627\u0641\u0638 \u0627\u0644\u0639\u0627\u0644\u0645\u064A\u0629 \u062A\u0641\u062A\u0631\u0636 \u063A\u0627\u0644\u0628\u064B\u0627 \u0634\u0628\u0643\u0629 \u0635\u0631\u0641 \u062E\u0627\u0635\u0629 \u0628\u0647\u0627. \u0623\u0645\u0627 plugnplay Wallet \u0641\u0645\u0635\u0645\u0645\u0629 \u0644\u062A\u0639\u0645\u0644 \u0645\u0639 \u0645\u0633\u0627\u0631\u0627\u062A \u0628\u0646\u0643\u0643 \u0648\u0634\u0631\u0643\u0627\u0621 QR \u0648\u0645\u062E\u0631\u062C\u0627\u062A \u0627\u0644\u062A\u0633\u0648\u064A\u0629.",
+    "Global wallets often assume their payout network. Modullars Wallet is designed to sit with your bank rails, QR partners, and settlement exports.": "\u0627\u0644\u0645\u062D\u0627\u0641\u0638 \u0627\u0644\u0639\u0627\u0644\u0645\u064A\u0629 \u062A\u0641\u062A\u0631\u0636 \u063A\u0627\u0644\u0628\u064B\u0627 \u0634\u0628\u0643\u0629 \u0635\u0631\u0641 \u062E\u0627\u0635\u0629 \u0628\u0647\u0627. \u0623\u0645\u0627 Modullars Wallet \u0641\u0645\u0635\u0645\u0645\u0629 \u0644\u062A\u0639\u0645\u0644 \u0645\u0639 \u0645\u0633\u0627\u0631\u0627\u062A \u0628\u0646\u0643\u0643 \u0648\u0634\u0631\u0643\u0627\u0621 QR \u0648\u0645\u062E\u0631\u062C\u0627\u062A \u0627\u0644\u062A\u0633\u0648\u064A\u0629.",
     // architecture
     "ARCHITECTURE": "\u0627\u0644\u0647\u0646\u062F\u0633\u0629",
     "Customer apps call wallet APIs; pockets and movements are ledger-backed; payout and funding connect to your rails and settlement.": "\u062A\u0637\u0628\u064A\u0642\u0627\u062A \u0627\u0644\u0639\u0645\u0644\u0627\u0621 \u062A\u0646\u0627\u062F\u064A \u0648\u0627\u062C\u0647\u0627\u062A \u0627\u0644\u0645\u062D\u0641\u0638\u0629\u061B \u0648\u0627\u0644\u0645\u062D\u0627\u0641\u0638 \u0648\u0627\u0644\u062D\u0631\u0643\u0627\u062A \u0645\u0633\u0646\u062F\u0629 \u0628\u0627\u0644\u0633\u062C\u0644\u061B \u0648\u0627\u0644\u0635\u0631\u0641 \u0648\u0627\u0644\u062A\u0645\u0648\u064A\u0644 \u064A\u062A\u0635\u0644\u0627\u0646 \u0628\u0645\u0633\u0627\u0631\u0627\u062A\u0643 \u0648\u062A\u0633\u0648\u064A\u062A\u0643.",
@@ -14138,7 +14138,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "Balances and PII reside in the programme region (EG / KSA / UAE options); cross-border classes listed in the DPA.": "\u0627\u0644\u0623\u0631\u0635\u062F\u0629 \u0648\u0627\u0644\u0628\u064A\u0627\u0646\u0627\u062A \u0627\u0644\u0634\u062E\u0635\u064A\u0629 \u062A\u0628\u0642\u0649 \u0641\u064A \u0645\u0646\u0637\u0642\u0629 \u0627\u0644\u0628\u0631\u0646\u0627\u0645\u062C (\u062E\u064A\u0627\u0631\u0627\u062A EG / KSA / UAE)\u060C \u0648\u0641\u0626\u0627\u062A \u0627\u0644\u0646\u0642\u0644 \u0639\u0628\u0631 \u0627\u0644\u062D\u062F\u0648\u062F \u0645\u0630\u0643\u0648\u0631\u0629 \u0641\u064A \u0627\u062A\u0641\u0627\u0642\u064A\u0629 \u0645\u0639\u0627\u0644\u062C\u0629 \u0627\u0644\u0628\u064A\u0627\u0646\u0627\u062A.",
     "HA/DR for ledger and API tiers with multi-AZ redundancy and programme RTO/RPO.": "\u062A\u0648\u0627\u0641\u0631 \u0639\u0627\u0644\u064D \u0648\u0627\u0633\u062A\u0639\u0627\u062F\u0629 \u0643\u0648\u0627\u0631\u062B \u0644\u0637\u0628\u0642\u0627\u062A \u0627\u0644\u0633\u062C\u0644 \u0648\u0648\u0627\u062C\u0647\u0627\u062A API \u0628\u062A\u0643\u0631\u0627\u0631 \u0645\u062A\u0639\u062F\u062F \u0627\u0644\u0645\u0646\u0627\u0637\u0642 \u0648\u0632\u0645\u0646\u064A \u0627\u0633\u062A\u0639\u0627\u062F\u0629 \u0648\u0623\u0647\u062F\u0627\u0641 \u0646\u0642\u0637\u0629 \u0627\u0633\u062A\u0639\u0627\u062F\u0629 \u0645\u062D\u062F\u062F\u0629 \u0644\u0644\u0628\u0631\u0646\u0627\u0645\u062C.",
     "Wallet signing keys follow HSM or managed KMS custody agreed in the enterprise DPA.": "\u0645\u0641\u0627\u062A\u064A\u062D \u062A\u0648\u0642\u064A\u0639 \u0627\u0644\u0645\u062D\u0641\u0638\u0629 \u062A\u062A\u0628\u0639 \u062D\u0641\u0638\u064B\u0627 \u0641\u064A HSM \u0623\u0648 KMS \u0645\u064F\u062F\u0627\u0631 \u0643\u0645\u0627 \u064A\u064F\u062A\u0641\u0642 \u0639\u0644\u064A\u0647 \u0641\u064A \u0627\u062A\u0641\u0627\u0642\u064A\u0629 \u0645\u0639\u0627\u0644\u062C\u0629 \u0627\u0644\u0628\u064A\u0627\u0646\u0627\u062A \u0627\u0644\u0645\u0624\u0633\u0633\u064A\u0629.",
-    "White-label UX sits behind your brand; plugnplay is the wallet control plane.": "\u062A\u062C\u0631\u0628\u0629 \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645 \u0628\u0639\u0644\u0627\u0645\u0629 \u0628\u064A\u0636\u0627\u0621 \u062A\u0639\u0645\u0644 \u062A\u062D\u062A \u0639\u0644\u0627\u0645\u062A\u0643\u060C \u0648plugnplay \u0647\u064A \u0645\u0633\u062A\u0648\u0649 \u0627\u0644\u062A\u062D\u0643\u0645 \u0641\u064A \u0627\u0644\u0645\u062D\u0641\u0638\u0629.",
+    "White-label UX sits behind your brand; Modullars is the wallet control plane.": "\u062A\u062C\u0631\u0628\u0629 \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645 \u0628\u0639\u0644\u0627\u0645\u0629 \u0628\u064A\u0636\u0627\u0621 \u062A\u0639\u0645\u0644 \u062A\u062D\u062A \u0639\u0644\u0627\u0645\u062A\u0643\u060C \u0648Modullars \u0647\u064A \u0645\u0633\u062A\u0648\u0649 \u0627\u0644\u062A\u062D\u0643\u0645 \u0641\u064A \u0627\u0644\u0645\u062D\u0641\u0638\u0629.",
     // integration
     "INTEGRATION": "\u0627\u0644\u062A\u0643\u0627\u0645\u0644",
     "Integration experience": "\u062A\u062C\u0631\u0628\u0629 \u0627\u0644\u062A\u0643\u0627\u0645\u0644",
@@ -14194,7 +14194,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "How are FX or points conversions handled?": "\u0643\u064A\u0641 \u062A\u064F\u0639\u0627\u0644\u064E\u062C \u062A\u062D\u0648\u064A\u0644\u0627\u062A \u0627\u0644\u0639\u0645\u0644\u0627\u062A \u0623\u0648 \u0627\u0644\u0646\u0642\u0627\u0637\u061F",
     "Cross-type conversions use operator-defined rules and customer disclosure templates.": "\u0627\u0644\u062A\u062D\u0648\u064A\u0644 \u0628\u064A\u0646 \u0627\u0644\u0623\u0646\u0648\u0627\u0639 \u064A\u0633\u062A\u062E\u062F\u0645 \u0642\u0648\u0627\u0639\u062F \u064A\u062D\u062F\u062F\u0647\u0627 \u0627\u0644\u0645\u0634\u063A\u0644 \u0648\u0642\u0648\u0627\u0644\u0628 \u0625\u0641\u0635\u0627\u062D \u0644\u0644\u0639\u0645\u064A\u0644.",
     "Is the wallet white-label?": "\u0647\u0644 \u0627\u0644\u0645\u062D\u0641\u0638\u0629 \u0628\u0639\u0644\u0627\u0645\u0629 \u0628\u064A\u0636\u0627\u0621\u061F",
-    "Yes. UX patterns are designed to sit behind your brand; plugnplay provides the control plane and APIs.": "\u0646\u0639\u0645. \u0623\u0646\u0645\u0627\u0637 \u062A\u062C\u0631\u0628\u0629 \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645 \u0645\u0635\u0645\u0645\u0629 \u0644\u062A\u0639\u0645\u0644 \u062A\u062D\u062A \u0639\u0644\u0627\u0645\u062A\u0643\u060C \u0648plugnplay \u062A\u0648\u0641\u0631 \u0645\u0633\u062A\u0648\u0649 \u0627\u0644\u062A\u062D\u0643\u0645 \u0648\u0648\u0627\u062C\u0647\u0627\u062A API.",
+    "Yes. UX patterns are designed to sit behind your brand; Modullars provides the control plane and APIs.": "\u0646\u0639\u0645. \u0623\u0646\u0645\u0627\u0637 \u062A\u062C\u0631\u0628\u0629 \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645 \u0645\u0635\u0645\u0645\u0629 \u0644\u062A\u0639\u0645\u0644 \u062A\u062D\u062A \u0639\u0644\u0627\u0645\u062A\u0643\u060C \u0648Modullars \u062A\u0648\u0641\u0631 \u0645\u0633\u062A\u0648\u0649 \u0627\u0644\u062A\u062D\u0643\u0645 \u0648\u0648\u0627\u062C\u0647\u0627\u062A API.",
     "Does this replace our core ledger?": "\u0647\u0644 \u064A\u0633\u062A\u0628\u062F\u0644 \u0647\u0630\u0627 \u0633\u062C\u0644\u0646\u0627 \u0627\u0644\u0623\u0633\u0627\u0633\u064A\u061F",
     "It provides wallet pocket ledgers and exports. Your GL / core remains the bank of record as you design the integration.": "\u064A\u0648\u0641\u0651\u0631 \u0633\u062C\u0644\u0627\u062A \u0645\u062D\u0627\u0641\u0638 \u0648\u0645\u062E\u0631\u062C\u0627\u062A. \u0648\u064A\u0628\u0642\u0649 \u062F\u0641\u062A\u0631 \u0627\u0644\u0623\u0633\u062A\u0627\u0630 \u0627\u0644\u0639\u0627\u0645 \u0623\u0648 \u0627\u0644\u0646\u0638\u0627\u0645 \u0627\u0644\u0623\u0633\u0627\u0633\u064A \u0644\u062F\u064A\u0643 \u0647\u0648 \u0627\u0644\u0633\u062C\u0644 \u0627\u0644\u0645\u0631\u062C\u0639\u064A \u062D\u0633\u0628 \u062A\u0635\u0645\u064A\u0645 \u0627\u0644\u062A\u0643\u0627\u0645\u0644.",
     "Which QR rails are supported?": "\u0623\u064A \u0645\u0633\u0627\u0631\u0627\u062A QR \u0645\u062F\u0639\u0648\u0645\u0629\u061F",
@@ -14305,7 +14305,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "Mobile apps": "\u062A\u0637\u0628\u064A\u0642\u0627\u062A \u0627\u0644\u0645\u0648\u0628\u0627\u064A\u0644",
     "Web portals & dashboards": "\u0628\u0648\u0627\u0628\u0627\u062A \u0627\u0644\u0648\u064A\u0628 \u0648\u0644\u0648\u062D\u0627\u062A \u0627\u0644\u0645\u0639\u0644\u0648\u0645\u0627\u062A",
     "AI process automation": "\u0623\u062A\u0645\u062A\u0629 \u0627\u0644\u0639\u0645\u0644\u064A\u0627\u062A \u0628\u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064A",
-    "Why plugnplay": "\u0644\u0645\u0627\u0630\u0627 plugnplay",
+    "Why Modullars": "\u0644\u0645\u0627\u0630\u0627 Modullars",
     "Industries": "\u0627\u0644\u0642\u0637\u0627\u0639\u0627\u062A",
     "Clients": "\u0627\u0644\u0639\u0645\u0644\u0627\u0621",
     "Talk to an expert": "\u062A\u062D\u062F\u0651\u062B \u0625\u0644\u0649 \u062E\u0628\u064A\u0631",
@@ -14313,7 +14313,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "Digital payments & transformation consultancy": "\u0627\u0633\u062A\u0634\u0627\u0631\u0627\u062A \u0627\u0644\u0645\u062F\u0641\u0648\u0639\u0627\u062A \u0627\u0644\u0631\u0642\u0645\u064A\u0629 \u0648\u0627\u0644\u062A\u062D\u0648\u0644 \u0627\u0644\u0631\u0642\u0645\u064A",
     "Payments that snap into place.": "\u0645\u062F\u0641\u0648\u0639\u0627\u062A \u062C\u0627\u0647\u0632\u0629 \u062A\u0648\u0635\u0651\u0644\u0647\u0627 \u0648\u062A\u0634\u062A\u063A\u0644 \u0645\u0646 \u0623\u0648\u0644 \u064A\u0648\u0645.",
     "Stay ready continuously.": "\u0627\u0628\u0642\u064E \u062C\u0627\u0647\u0632\u064B\u0627 \u062F\u0627\u0626\u0645\u064B\u0627.",
-    "plugnplay helps financial institutions and enterprises scale securely, govern effectively, and innovate with confidence.": "\u062A\u0633\u0627\u0639\u062F plugnplay \u0627\u0644\u0645\u0624\u0633\u0633\u0627\u062A \u0627\u0644\u0645\u0627\u0644\u064A\u0629 \u0648\u0627\u0644\u0634\u0631\u0643\u0627\u062A \u0639\u0644\u0649 \u0627\u0644\u062A\u0648\u0633\u0639 \u0628\u0623\u0645\u0627\u0646\u060C \u0648\u0627\u0644\u062D\u0648\u0643\u0645\u0629 \u0628\u0641\u0627\u0639\u0644\u064A\u0629\u060C \u0648\u0627\u0644\u0627\u0628\u062A\u0643\u0627\u0631 \u0628\u062B\u0642\u0629.",
+    "Modullars helps financial institutions and enterprises scale securely, govern effectively, and innovate with confidence.": "\u062A\u0633\u0627\u0639\u062F Modullars \u0627\u0644\u0645\u0624\u0633\u0633\u0627\u062A \u0627\u0644\u0645\u0627\u0644\u064A\u0629 \u0648\u0627\u0644\u0634\u0631\u0643\u0627\u062A \u0639\u0644\u0649 \u0627\u0644\u062A\u0648\u0633\u0639 \u0628\u0623\u0645\u0627\u0646\u060C \u0648\u0627\u0644\u062D\u0648\u0643\u0645\u0629 \u0628\u0641\u0627\u0639\u0644\u064A\u0629\u060C \u0648\u0627\u0644\u0627\u0628\u062A\u0643\u0627\u0631 \u0628\u062B\u0642\u0629.",
     "Book a consultation": "\u0627\u062D\u062C\u0632 \u0627\u0633\u062A\u0634\u0627\u0631\u0629",
     "Explore services": "\u0627\u0633\u062A\u0643\u0634\u0641 \u0627\u0644\u062E\u062F\u0645\u0627\u062A",
     // hero dashboard sample
@@ -14345,7 +14345,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "Compliance status": "\u062D\u0627\u0644\u0629 \u0627\u0644\u0627\u0645\u062A\u062B\u0627\u0644",
     "Approved 72 \xB7 In review 19 \xB7 Expiring 4": "72 \u0645\u0639\u062A\u0645\u062F\u064B\u0627 \xB7 19 \u0642\u064A\u062F \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \xB7 4 \u0642\u0627\u0631\u0628 \u0627\u0644\u0627\u0646\u062A\u0647\u0627\u0621",
     // ticker
-    "plugnplay Digital Payment Modules | Digital Payments Compliance | Digital Transformation Consulting": "\u0648\u062D\u062F\u0627\u062A \u0627\u0644\u0645\u062F\u0641\u0648\u0639\u0627\u062A \u0627\u0644\u0631\u0642\u0645\u064A\u0629 \u0645\u0646 plugnplay | \u0627\u0644\u0627\u0645\u062A\u062B\u0627\u0644 \u0644\u0644\u0645\u062F\u0641\u0648\u0639\u0627\u062A \u0627\u0644\u0631\u0642\u0645\u064A\u0629 | \u0627\u0633\u062A\u0634\u0627\u0631\u0627\u062A \u0627\u0644\u062A\u062D\u0648\u0644 \u0627\u0644\u0631\u0642\u0645\u064A",
+    "Modullars Digital Payment Modules | Digital Payments Compliance | Digital Transformation Consulting": "\u0648\u062D\u062F\u0627\u062A \u0627\u0644\u0645\u062F\u0641\u0648\u0639\u0627\u062A \u0627\u0644\u0631\u0642\u0645\u064A\u0629 \u0645\u0646 Modullars | \u0627\u0644\u0627\u0645\u062A\u062B\u0627\u0644 \u0644\u0644\u0645\u062F\u0641\u0648\u0639\u0627\u062A \u0627\u0644\u0631\u0642\u0645\u064A\u0629 | \u0627\u0633\u062A\u0634\u0627\u0631\u0627\u062A \u0627\u0644\u062A\u062D\u0648\u0644 \u0627\u0644\u0631\u0642\u0645\u064A",
     // what we offer
     "What we offer": "\u0645\u0627 \u0646\u0642\u062F\u0645\u0647",
     "Comprehensive capabilities across the payment value chain": "\u0642\u062F\u0631\u0627\u062A \u0645\u062A\u0643\u0627\u0645\u0644\u0629 \u0639\u0644\u0649 \u0627\u0645\u062A\u062F\u0627\u062F \u0633\u0644\u0633\u0644\u0629 \u0642\u064A\u0645\u0629 \u0627\u0644\u0645\u062F\u0641\u0648\u0639\u0627\u062A",
@@ -14358,10 +14358,10 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "Client Software Solutions": "\u062D\u0644\u0648\u0644 \u0628\u0631\u0645\u062C\u064A\u0627\u062A \u0627\u0644\u0639\u0645\u0644\u0627\u0621",
     "Mobile Apps, Executive Portals & AI Automation": "\u062A\u0637\u0628\u064A\u0642\u0627\u062A \u0627\u0644\u0645\u0648\u0628\u0627\u064A\u0644 \u0648\u0628\u0648\u0627\u0628\u0627\u062A \u0627\u0644\u0625\u062F\u0627\u0631\u0629 \u0648\u0627\u0644\u0623\u062A\u0645\u062A\u0629 \u0628\u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064A",
     // why
-    "plugnplay Digital Payment Architecture": "\u0647\u0646\u062F\u0633\u0629 \u0645\u062F\u0641\u0648\u0639\u0627\u062A \u0631\u0642\u0645\u064A\u0629 \u0645\u0646 plugnplay",
-    "Why plugnplay?": "\u0644\u0645\u0627\u0630\u0627 plugnplay\u061F",
-    "plugnplay payment architecture, built for speed and scale": "\u0647\u0646\u062F\u0633\u0629 \u0645\u062F\u0641\u0648\u0639\u0627\u062A \u0645\u0646 plugnplay\u060C \u0645\u0628\u0646\u064A\u0629 \u0644\u0644\u0633\u0631\u0639\u0629 \u0648\u0627\u0644\u062A\u0648\u0633\u0639",
-    "Instead of rigid, monolithic legacy systems, plugnplay delivers pre-built, compliant payment and security building blocks. Pick only the capabilities you need, connect via unified APIs, and launch in record time.": "\u0628\u062F\u0644\u064B\u0627 \u0645\u0646 \u0627\u0644\u0623\u0646\u0638\u0645\u0629 \u0627\u0644\u0642\u062F\u064A\u0645\u0629 \u0627\u0644\u062C\u0627\u0645\u062F\u0629 \u0648\u0627\u0644\u0645\u062A\u062C\u0627\u0646\u0633\u0629\u060C \u062A\u0642\u062F\u0645 plugnplay \u0648\u062D\u062F\u0627\u062A \u0645\u062F\u0641\u0648\u0639\u0627\u062A \u0648\u0623\u0645\u0646 \u062C\u0627\u0647\u0632\u0629 \u0648\u0645\u062A\u0648\u0627\u0641\u0642\u0629 \u0645\u0639 \u0627\u0644\u0645\u062A\u0637\u0644\u0628\u0627\u062A. \u0627\u062E\u062A\u0631 \u0627\u0644\u0642\u062F\u0631\u0627\u062A \u0627\u0644\u062A\u064A \u062A\u062D\u062A\u0627\u062C\u0647\u0627 \u0641\u0642\u0637\u060C \u0648\u0627\u0631\u0628\u0637\u0647\u0627 \u0639\u0628\u0631 \u0648\u0627\u062C\u0647\u0627\u062A API \u0645\u0648\u062D\u0651\u062F\u0629\u060C \u0648\u0623\u0637\u0644\u0642 \u0641\u064A \u0648\u0642\u062A \u0642\u064A\u0627\u0633\u064A.",
+    "Modullars Digital Payment Architecture": "\u0647\u0646\u062F\u0633\u0629 \u0645\u062F\u0641\u0648\u0639\u0627\u062A \u0631\u0642\u0645\u064A\u0629 \u0645\u0646 Modullars",
+    "Why Modullars?": "\u0644\u0645\u0627\u0630\u0627 Modullars\u061F",
+    "Modullars payment architecture, built for speed and scale": "\u0647\u0646\u062F\u0633\u0629 \u0645\u062F\u0641\u0648\u0639\u0627\u062A \u0645\u0646 Modullars\u060C \u0645\u0628\u0646\u064A\u0629 \u0644\u0644\u0633\u0631\u0639\u0629 \u0648\u0627\u0644\u062A\u0648\u0633\u0639",
+    "Instead of rigid, monolithic legacy systems, Modullars delivers pre-built, compliant payment and security building blocks. Pick only the capabilities you need, connect via unified APIs, and launch in record time.": "\u0628\u062F\u0644\u064B\u0627 \u0645\u0646 \u0627\u0644\u0623\u0646\u0638\u0645\u0629 \u0627\u0644\u0642\u062F\u064A\u0645\u0629 \u0627\u0644\u062C\u0627\u0645\u062F\u0629 \u0648\u0627\u0644\u0645\u062A\u062C\u0627\u0646\u0633\u0629\u060C \u062A\u0642\u062F\u0645 Modullars \u0648\u062D\u062F\u0627\u062A \u0645\u062F\u0641\u0648\u0639\u0627\u062A \u0648\u0623\u0645\u0646 \u062C\u0627\u0647\u0632\u0629 \u0648\u0645\u062A\u0648\u0627\u0641\u0642\u0629 \u0645\u0639 \u0627\u0644\u0645\u062A\u0637\u0644\u0628\u0627\u062A. \u0627\u062E\u062A\u0631 \u0627\u0644\u0642\u062F\u0631\u0627\u062A \u0627\u0644\u062A\u064A \u062A\u062D\u062A\u0627\u062C\u0647\u0627 \u0641\u0642\u0637\u060C \u0648\u0627\u0631\u0628\u0637\u0647\u0627 \u0639\u0628\u0631 \u0648\u0627\u062C\u0647\u0627\u062A API \u0645\u0648\u062D\u0651\u062F\u0629\u060C \u0648\u0623\u0637\u0644\u0642 \u0641\u064A \u0648\u0642\u062A \u0642\u064A\u0627\u0633\u064A.",
     "Drop-In Integration": "\u062A\u0643\u0627\u0645\u0644 \u062C\u0627\u0647\u0632 \u0644\u0644\u062F\u0645\u062C",
     "Seamlessly connect new payment gateways, acquiring switches, or digital wallets into your existing core infrastructure without disruptive IT overhauls.": "\u0627\u0631\u0628\u0637 \u0628\u0648\u0627\u0628\u0627\u062A \u062F\u0641\u0639 \u062C\u062F\u064A\u062F\u0629 \u0623\u0648 \u0633\u0648\u064A\u062A\u0634\u0627\u062A \u0627\u0633\u062A\u062D\u0648\u0627\u0630 \u0623\u0648 \u0645\u062D\u0627\u0641\u0638 \u0631\u0642\u0645\u064A\u0629 \u0628\u0633\u0644\u0627\u0633\u0629 \u0645\u0639 \u0628\u0646\u064A\u062A\u0643 \u0627\u0644\u0623\u0633\u0627\u0633\u064A\u0629 \u0627\u0644\u062D\u0627\u0644\u064A\u0629\u060C \u062F\u0648\u0646 \u0625\u0639\u0627\u062F\u0629 \u0647\u064A\u0643\u0644\u0629 \u062A\u0642\u0646\u064A\u0629 \u0645\u0639\u0637\u0650\u0651\u0644\u0629.",
     "Zero Legacy Disruption": "\u0628\u0644\u0627 \u062A\u0639\u0637\u064A\u0644 \u0644\u0644\u0623\u0646\u0638\u0645\u0629 \u0627\u0644\u0642\u0627\u0626\u0645\u0629",
@@ -14394,7 +14394,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "Governance, regulatory advisory and certification support, so every change is documented and audit-ready.": "\u062D\u0648\u0643\u0645\u0629 \u0648\u0627\u0633\u062A\u0634\u0627\u0631\u0627\u062A \u0631\u0642\u0627\u0628\u064A\u0629 \u0648\u062F\u0639\u0645 \u0644\u0644\u0627\u0639\u062A\u0645\u0627\u062F\u060C \u0644\u064A\u0643\u0648\u0646 \u0643\u0644 \u062A\u063A\u064A\u064A\u0631 \u0645\u0648\u062B\u0642\u064B\u0627 \u0648\u062C\u0627\u0647\u0632\u064B\u0627 \u0644\u0644\u062A\u062F\u0642\u064A\u0642.",
     // positioning
     "Core Positioning": "\u0627\u0644\u062A\u0645\u0648\u0636\u0639 \u0627\u0644\u0623\u0633\u0627\u0633\u064A",
-    "plugnplay is a specialized Digital Payments and Digital Transformation consulting firm enabling financial institutions and enterprises to": "plugnplay \u0634\u0631\u0643\u0629 \u0627\u0633\u062A\u0634\u0627\u0631\u0627\u062A \u0645\u062A\u062E\u0635\u0635\u0629 \u0641\u064A \u0627\u0644\u0645\u062F\u0641\u0648\u0639\u0627\u062A \u0627\u0644\u0631\u0642\u0645\u064A\u0629 \u0648\u0627\u0644\u062A\u062D\u0648\u0644 \u0627\u0644\u0631\u0642\u0645\u064A\u060C \u062A\u0645\u0643\u0651\u0646 \u0627\u0644\u0645\u0624\u0633\u0633\u0627\u062A \u0627\u0644\u0645\u0627\u0644\u064A\u0629 \u0648\u0627\u0644\u0634\u0631\u0643\u0627\u062A \u0645\u0646",
+    "Modullars is a specialized Digital Payments and Digital Transformation consulting firm enabling financial institutions and enterprises to": "Modullars \u0634\u0631\u0643\u0629 \u0627\u0633\u062A\u0634\u0627\u0631\u0627\u062A \u0645\u062A\u062E\u0635\u0635\u0629 \u0641\u064A \u0627\u0644\u0645\u062F\u0641\u0648\u0639\u0627\u062A \u0627\u0644\u0631\u0642\u0645\u064A\u0629 \u0648\u0627\u0644\u062A\u062D\u0648\u0644 \u0627\u0644\u0631\u0642\u0645\u064A\u060C \u062A\u0645\u0643\u0651\u0646 \u0627\u0644\u0645\u0624\u0633\u0633\u0627\u062A \u0627\u0644\u0645\u0627\u0644\u064A\u0629 \u0648\u0627\u0644\u0634\u0631\u0643\u0627\u062A \u0645\u0646",
     "scale securely, govern effectively, and innovate sustainably.": "\u0627\u0644\u062A\u0648\u0633\u0639 \u0628\u0623\u0645\u0627\u0646\u060C \u0648\u0627\u0644\u062D\u0648\u0643\u0645\u0629 \u0628\u0641\u0627\u0639\u0644\u064A\u0629\u060C \u0648\u0627\u0644\u0627\u0628\u062A\u0643\u0627\u0631 \u0628\u0634\u0643\u0644 \u0645\u0633\u062A\u062F\u0627\u0645.",
     "Integrated Delivery Model": "\u0646\u0645\u0648\u0630\u062C \u062A\u0646\u0641\u064A\u0630 \u0645\u062A\u0643\u0627\u0645\u0644",
     "We advise, design, implement, and govern end-to-end": "\u0646\u0642\u062F\u0645 \u0627\u0644\u0627\u0633\u062A\u0634\u0627\u0631\u0629 \u0648\u0627\u0644\u062A\u0635\u0645\u064A\u0645 \u0648\u0627\u0644\u062A\u0646\u0641\u064A\u0630 \u0648\u0627\u0644\u062D\u0648\u0643\u0645\u0629 \u0645\u0646 \u0627\u0644\u0628\u062F\u0627\u064A\u0629 \u0644\u0644\u0646\u0647\u0627\u064A\u0629",
@@ -14433,7 +14433,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "A specialized digital payments and digital transformation consultancy for financial institutions and enterprises.": "\u0634\u0631\u0643\u0629 \u0627\u0633\u062A\u0634\u0627\u0631\u0627\u062A \u0645\u062A\u062E\u0635\u0635\u0629 \u0641\u064A \u0627\u0644\u0645\u062F\u0641\u0648\u0639\u0627\u062A \u0627\u0644\u0631\u0642\u0645\u064A\u0629 \u0648\u0627\u0644\u062A\u062D\u0648\u0644 \u0627\u0644\u0631\u0642\u0645\u064A \u0644\u0644\u0645\u0624\u0633\u0633\u0627\u062A \u0627\u0644\u0645\u0627\u0644\u064A\u0629 \u0648\u0627\u0644\u0634\u0631\u0643\u0627\u062A.",
     "El-Nozha St, Heliopolis, Cairo Governorate, Egypt": "\u0634\u0627\u0631\u0639 \u0627\u0644\u0646\u0632\u0647\u0629\u060C \u0645\u0635\u0631 \u0627\u0644\u062C\u062F\u064A\u062F\u0629\u060C \u0645\u062D\u0627\u0641\u0638\u0629 \u0627\u0644\u0642\u0627\u0647\u0631\u0629\u060C \u0645\u0635\u0631",
     "Serving the MEA region": "\u0646\u062E\u062F\u0645 \u0645\u0646\u0637\u0642\u0629 \u0627\u0644\u0634\u0631\u0642 \u0627\u0644\u0623\u0648\u0633\u0637 \u0648\u0623\u0641\u0631\u064A\u0642\u064A\u0627",
-    "\xA9 2026 plugnplay. All rights reserved.": "\xA9 2026 plugnplay. \u062C\u0645\u064A\u0639 \u0627\u0644\u062D\u0642\u0648\u0642 \u0645\u062D\u0641\u0648\u0638\u0629.",
+    "\xA9 2026 Modullars. All rights reserved.": "\xA9 2026 Modullars. \u062C\u0645\u064A\u0639 \u0627\u0644\u062D\u0642\u0648\u0642 \u0645\u062D\u0641\u0648\u0638\u0629.",
     // service page chrome
     "All consultancy services": "\u0643\u0644 \u062E\u062F\u0645\u0627\u062A \u0627\u0644\u0627\u0633\u062A\u0634\u0627\u0631\u0627\u062A",
     "What it is": "\u0645\u0627 \u0647\u064A",
@@ -14602,7 +14602,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var alts = [
     ["Build in-house", "Multipocket ledger semantics, conversion disclosure, and P2P rails are a product platform \u2014 not a weekend feature on core."],
     ["Local incumbent wallet", "Many incumbents ship a single cash balance. Multipocket types are the default model here."],
-    ["Global wallet SaaS", "Global wallets often assume their payout network. plugnplay Wallet is designed to sit with your bank rails, QR partners, and settlement exports."]
+    ["Global wallet SaaS", "Global wallets often assume their payout network. Modullars Wallet is designed to sit with your bank rails, QR partners, and settlement exports."]
   ];
   var arch = [
     ["Customer surfaces", "Your branded app / web \u2014 white-label patterns"],
@@ -14618,7 +14618,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var bullets = [
     "HA/DR for ledger and API tiers with multi-AZ redundancy and programme RTO/RPO.",
     "Wallet signing keys follow HSM or managed KMS custody agreed in the enterprise DPA.",
-    "White-label UX sits behind your brand; plugnplay is the wallet control plane."
+    "White-label UX sits behind your brand; Modullars is the wallet control plane."
   ];
   var timeline = [
     ["Week 1\u20132", "Programme types and SCA policy scoped in the first two weeks"],
@@ -14639,7 +14639,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var faq = [
     ["Can two pockets share the same type?", "Yes. Multiple pockets of the same type are supported with distinct labels."],
     ["How are FX or points conversions handled?", "Cross-type conversions use operator-defined rules and customer disclosure templates."],
-    ["Is the wallet white-label?", "Yes. UX patterns are designed to sit behind your brand; plugnplay provides the control plane and APIs."],
+    ["Is the wallet white-label?", "Yes. UX patterns are designed to sit behind your brand; Modullars provides the control plane and APIs."],
     ["Does this replace our core ledger?", "It provides wallet pocket ledgers and exports. Your GL / core remains the bank of record as you design the integration."],
     ["Which QR rails are supported?", "QR and instant-pay rails are enabled per market programme (for example Meeza QR where contracted) \u2014 confirm markets in a walkthrough."],
     ["Can AI change customer limits automatically?", "No. Assisted suggestions go to programme owners for approval before limits change."]
@@ -14787,7 +14787,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "pnp-wp-code2", children: [
           /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { children: [
             /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("small", { children: "REQUEST" }),
-            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("pre", { children: "GET https://api.plugnplay.example/v1/wallets/wlt_9a2/balance\nAuthorization: Bearer $PNP_TOKEN" })
+            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("pre", { children: "GET https://api.modullars.example/v1/wallets/wlt_9a2/balance\nAuthorization: Bearer $PNP_TOKEN" })
           ] }),
           /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { children: [
             /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("small", { children: "RESPONSE" }),
@@ -14938,8 +14938,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         ar: "\u0628\u0648\u0627\u0628\u0629 \u0627\u0644\u062F\u0641\u0639 \u0641\u064A \u0627\u0644\u0634\u0631\u0642 \u0627\u0644\u0623\u0648\u0633\u0637: \u0627\u0644\u0628\u0646\u0648\u0643 \u0648\u0645\u0632\u0648\u062F\u0648 \u062E\u062F\u0645\u0629 \u0627\u0644\u062F\u0641\u0639"
       },
       metaTitle: {
-        en: "Payment Gateway for the Middle East: Banks & PSPs | plugnplay",
-        ar: "\u0628\u0648\u0627\u0628\u0629 \u0627\u0644\u062F\u0641\u0639 \u0641\u064A \u0627\u0644\u0634\u0631\u0642 \u0627\u0644\u0623\u0648\u0633\u0637: \u0627\u0644\u0628\u0646\u0648\u0643 \u0648\u0645\u0632\u0648\u062F\u0648 \u062E\u062F\u0645\u0629 \u0627\u0644\u062F\u0641\u0639 | plugnplay"
+        en: "Payment Gateway for the Middle East: Banks & PSPs | Modullars",
+        ar: "\u0628\u0648\u0627\u0628\u0629 \u0627\u0644\u062F\u0641\u0639 \u0641\u064A \u0627\u0644\u0634\u0631\u0642 \u0627\u0644\u0623\u0648\u0633\u0637: \u0627\u0644\u0628\u0646\u0648\u0643 \u0648\u0645\u0632\u0648\u062F\u0648 \u062E\u062F\u0645\u0629 \u0627\u0644\u062F\u0641\u0639 | Modullars"
       },
       metaDesc: {
         en: "What a payment gateway has to do in Egypt, the Gulf and Africa: acquirer routing, merchant ID mapping, tokenisation, settlement, and the PCI DSS evidence a bank asks for before it connects you.",
@@ -15030,8 +15030,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         ar: "\u0627\u0644\u062A\u0633\u0648\u064A\u0629 \u0648\u0627\u0644\u0645\u0637\u0627\u0628\u0642\u0629 \u0641\u064A \u0645\u0635\u0631 \u0648\u0627\u0644\u062E\u0644\u064A\u062C: \u0627\u0644\u0628\u0646\u0648\u0643 \u0648\u0645\u0632\u0648\u062F\u0648 \u062E\u062F\u0645\u0629 \u0627\u0644\u062F\u0641\u0639"
       },
       metaTitle: {
-        en: "Settlement & Reconciliation for Egypt & the GCC: Banks & PSPs | plugnplay",
-        ar: "\u0627\u0644\u062A\u0633\u0648\u064A\u0629 \u0648\u0627\u0644\u0645\u0637\u0627\u0628\u0642\u0629 \u0641\u064A \u0645\u0635\u0631 \u0648\u0627\u0644\u062E\u0644\u064A\u062C: \u0627\u0644\u0628\u0646\u0648\u0643 \u0648\u0645\u0632\u0648\u062F\u0648 \u062E\u062F\u0645\u0629 \u0627\u0644\u062F\u0641\u0639 | plugnplay"
+        en: "Settlement & Reconciliation for Egypt & the GCC: Banks & PSPs | Modullars",
+        ar: "\u0627\u0644\u062A\u0633\u0648\u064A\u0629 \u0648\u0627\u0644\u0645\u0637\u0627\u0628\u0642\u0629 \u0641\u064A \u0645\u0635\u0631 \u0648\u0627\u0644\u062E\u0644\u064A\u062C: \u0627\u0644\u0628\u0646\u0648\u0643 \u0648\u0645\u0632\u0648\u062F\u0648 \u062E\u062F\u0645\u0629 \u0627\u0644\u062F\u0641\u0639 | Modullars"
       },
       metaDesc: {
         en: "How settlement and reconciliation work for banks and PSPs in Egypt and the Gulf: batch close, matching acquirer and bank files, exception reason codes, maker-checker, and the audit trail regulators expect.",
@@ -15119,8 +15119,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "ar": "PCI DSS: \u0645\u0627 \u064A\u0637\u0644\u0628\u0647 \u0627\u0644\u0645\u0639\u064A\u0627\u0631 \u0645\u0646\u0643 \u0641\u0639\u0644\u064A\u064B\u0627"
       },
       "metaTitle": {
-        "en": "PCI DSS: What the Standard Actually Asks of You | plugnplay",
-        "ar": "PCI DSS: \u0645\u0627 \u064A\u0637\u0644\u0628\u0647 \u0627\u0644\u0645\u0639\u064A\u0627\u0631 \u0645\u0646\u0643 \u0641\u0639\u0644\u064A\u064B\u0627 | plugnplay"
+        "en": "PCI DSS: What the Standard Actually Asks of You | Modullars",
+        "ar": "PCI DSS: \u0645\u0627 \u064A\u0637\u0644\u0628\u0647 \u0627\u0644\u0645\u0639\u064A\u0627\u0631 \u0645\u0646\u0643 \u0641\u0639\u0644\u064A\u064B\u0627 | Modullars"
       },
       "metaDesc": {
         "en": "What PCI DSS requires, how scope is decided, the twelve requirements in plain terms, and the evidence an assessor samples under PCI DSS 4.0.1.",
@@ -15306,8 +15306,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "ar": "ISO/IEC 27001: \u0646\u0638\u0627\u0645 \u0625\u062F\u0627\u0631\u0629 \u0623\u0645\u0646 \u0645\u0639\u0644\u0648\u0645\u0627\u062A \u064A\u0635\u0645\u062F \u0623\u0645\u0627\u0645 \u0627\u0644\u062A\u062F\u0642\u064A\u0642"
       },
       "metaTitle": {
-        "en": "ISO/IEC 27001: An ISMS That Survives the Audit | plugnplay",
-        "ar": "ISO/IEC 27001: \u0646\u0638\u0627\u0645 \u0625\u062F\u0627\u0631\u0629 \u0623\u0645\u0646 \u0645\u0639\u0644\u0648\u0645\u0627\u062A \u064A\u0635\u0645\u062F \u0623\u0645\u0627\u0645 \u0627\u0644\u062A\u062F\u0642\u064A\u0642 | plugnplay"
+        "en": "ISO/IEC 27001: An ISMS That Survives the Audit | Modullars",
+        "ar": "ISO/IEC 27001: \u0646\u0638\u0627\u0645 \u0625\u062F\u0627\u0631\u0629 \u0623\u0645\u0646 \u0645\u0639\u0644\u0648\u0645\u0627\u062A \u064A\u0635\u0645\u062F \u0623\u0645\u0627\u0645 \u0627\u0644\u062A\u062F\u0642\u064A\u0642 | Modullars"
       },
       "metaDesc": {
         "en": "What ISO/IEC 27001 certifies, how scope and the risk assessment are built, what the Statement of Applicability records across the 93 Annex A controls, and where audits usually fail.",
@@ -15437,8 +15437,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "ar": "GRC: \u0645\u0627 \u064A\u0637\u0644\u0628\u0647 \u0627\u0644\u0645\u0646\u0638\u0651\u0645 \u0641\u0639\u0644\u064A\u064B\u0627"
       },
       "metaTitle": {
-        "en": "GRC: What Regulators Actually Ask For | plugnplay",
-        "ar": "GRC: \u0645\u0627 \u064A\u0637\u0644\u0628\u0647 \u0627\u0644\u0645\u0646\u0638\u0651\u0645 \u0641\u0639\u0644\u064A\u064B\u0627 | plugnplay"
+        "en": "GRC: What Regulators Actually Ask For | Modullars",
+        "ar": "GRC: \u0645\u0627 \u064A\u0637\u0644\u0628\u0647 \u0627\u0644\u0645\u0646\u0638\u0651\u0645 \u0641\u0639\u0644\u064A\u064B\u0627 | Modullars"
       },
       "metaDesc": {
         "en": "What governance, risk and compliance work looks like in practice: the risk register, the control file, the mapping to COSO, Basel III, IFRS 9, ISO/IEC 27001 and PCI DSS, and the board pack that ties them together.",
@@ -15596,8 +15596,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "ar": "AVS \u0648CVV: \u0645\u0627 \u064A\u062A\u062D\u0642\u0642\u0627\u0646 \u0645\u0646\u0647 \u0648\u0645\u0627 \u0644\u0627 \u064A\u062A\u062D\u0642\u0642\u0627\u0646 \u0645\u0646\u0647"
       },
       "metaTitle": {
-        "en": "AVS and CVV: What They Check, and What They Do Not | plugnplay",
-        "ar": "AVS \u0648CVV: \u0645\u0627 \u064A\u062A\u062D\u0642\u0642\u0627\u0646 \u0645\u0646\u0647 \u0648\u0645\u0627 \u0644\u0627 \u064A\u062A\u062D\u0642\u0642\u0627\u0646 \u0645\u0646\u0647 | plugnplay"
+        "en": "AVS and CVV: What They Check, and What They Do Not | Modullars",
+        "ar": "AVS \u0648CVV: \u0645\u0627 \u064A\u062A\u062D\u0642\u0642\u0627\u0646 \u0645\u0646\u0647 \u0648\u0645\u0627 \u0644\u0627 \u064A\u062A\u062D\u0642\u0642\u0627\u0646 \u0645\u0646\u0647 | Modullars"
       },
       "metaDesc": {
         "en": "How address verification and card verification value work during authorisation, what the issuer actually compares, where coverage is thin across Egypt, Africa and the Gulf, and why neither is a fraud guarantee.",
@@ -15755,8 +15755,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         "ar": "3-D Secure \u0648SCA: \u0645\u0627 \u064A\u0648\u062B\u0651\u0642\u0647 \u0648\u0645\u0627 \u0627\u0644\u0627\u0633\u062A\u062B\u0646\u0627\u0621\u0627\u062A"
       },
       "metaTitle": {
-        "en": "3-D Secure and SCA: What It Authenticates, and the Exemptions | plugnplay",
-        "ar": "3-D Secure \u0648SCA: \u0645\u0627 \u064A\u0648\u062B\u0651\u0642\u0647 \u0648\u0645\u0627 \u0627\u0644\u0627\u0633\u062A\u062B\u0646\u0627\u0621\u0627\u062A | plugnplay"
+        "en": "3-D Secure and SCA: What It Authenticates, and the Exemptions | Modullars",
+        "ar": "3-D Secure \u0648SCA: \u0645\u0627 \u064A\u0648\u062B\u0651\u0642\u0647 \u0648\u0645\u0627 \u0627\u0644\u0627\u0633\u062A\u062B\u0646\u0627\u0621\u0627\u062A | Modullars"
       },
       "metaDesc": {
         "en": "What 3-D Secure authenticates that AVS and CVV cannot, how PSD2 strong customer authentication is defined in the RTS, the exemption list article by article, and what a merchant should measure.",
@@ -16187,7 +16187,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     ] })
   };
   function Ticker({ pinned = false, below = false }) {
-    const phrase = "plugnplay Digital Payment Modules | Digital Payments Compliance | Digital Transformation Consulting";
+    const phrase = "Modullars Digital Payment Modules | Digital Payments Compliance | Digital Transformation Consulting";
     const group = (key, hidden) => /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("span", { className: "pnp-ticker-group", "aria-hidden": hidden || void 0, children: [0, 1, 2].map((i) => /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("span", { className: "pnp-ticker-item", children: [
       phrase,
       /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("span", { className: "pnp-ticker-sep", children: "|" })
@@ -16215,8 +16215,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     { number: "03", icon: "rocket", name: "Accelerated Time-to-Market", detail: "Compress deployment cycles from months to weeks using pre-certified, ready-to-launch components.", tag: "Weeks, Not Months", red: false },
     { number: "04", icon: "shield", name: "Built-In Compliance & Security", detail: "Every module is engineered from day one to meet strict PCI DSS, ISO, and Central Bank regulatory standards.", tag: "Compliance by Design", red: true }
   ];
-  var PURPLE = "#4C00FF";
-  var RED = "#FF5252";
+  var PURPLE = "#4C02F9";
+  var RED = "#FF5256";
   var LAV = "#F4F1FF";
   var LAV_STROKE = "#DDD5FF";
   function PaymentsFlow() {
@@ -16323,7 +16323,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     { src: bel_baqy_default, name: "Bel Baqy" }
   ];
   var sectionLinks = [
-    { id: "why", label: "Why plugnplay" },
+    { id: "why", label: "Why Modullars" },
     { id: "sectors", label: "Industries" },
     { id: "clients", label: "Clients" }
   ];
@@ -16564,8 +16564,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     }, [pathname]);
     return /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("header", { ref: headerRef, className: (menuOpen || ddOpen || searchOpen || solid && !(onHome && pinned) ? "pnp-header is-solid" : onHome && pinned ? "pnp-header is-dark" : "pnp-header") + (onHome ? " pnp-header--home" : ""), children: [
       onHome && pinned && !menuOpen && !ddOpen ? /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(Ticker, { pinned: true }) : null,
-      /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)(Link2, { className: "pnp-brand", to: "/", "aria-label": "plugnplay, home", onClick: close, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("img", { className: "pnp-logo-dark", src: logo_header_onlight_default, alt: "plugnplay" }),
+      /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)(Link2, { className: "pnp-brand", to: "/", "aria-label": "Modullars, home", onClick: close, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("img", { className: "pnp-logo-dark", src: logo_header_onlight_default, alt: "Modullars" }),
         /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("img", { className: "pnp-logo-light", src: logo_header_ondark_default, alt: "", "aria-hidden": "true" })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("nav", { className: menuOpen ? "pnp-nav is-open" : "pnp-nav", "aria-label": "Pages and sections", children: [
@@ -16631,16 +16631,16 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(PlusBg, { id: "pnp-plus-f" }),
       /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-footer-cta", children: [
         /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("h2", { children: "Let's build the future of digital payments together." }),
-        /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("a", { className: "pnp-cta", href: "mailto:maged@plugnplay-solutions.com", children: "Contact us" })
+        /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("a", { className: "pnp-cta", href: "mailto:maged@modullars.com", children: "Contact us" })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-footer-grid", children: [
         /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-footer-brand", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("img", { className: "pnp-footer-logo", src: logo_lockup_white_default, alt: "plugnplay" }),
+          /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("img", { className: "pnp-footer-logo", src: logo_lockup_white_default, alt: "Modullars" }),
           /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("p", { className: "pnp-footer-desc", children: "A specialized digital payments and digital transformation consultancy for financial institutions and enterprises." }),
           /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-footer-socials", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("a", { className: "pnp-footer-social", href: "https://www.linkedin.com/company/homlyy-com/", target: "_blank", rel: "noopener noreferrer", "aria-label": "plugnplay on LinkedIn", children: /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("svg", { viewBox: "0 0 24 24", width: "18", height: "18", fill: "currentColor", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("path", { d: "M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11.5H3V9.75zm6.5 0h3.83v1.57h.06c.53-1 1.84-2.07 3.78-2.07 4.04 0 4.78 2.66 4.78 6.12v5.88h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.29h-4V9.75z" }) }) }),
-            /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("a", { className: "pnp-footer-social", href: "https://maps.app.goo.gl/CQkeHPcseGvWaudv5?g_st=aw", target: "_blank", rel: "noopener noreferrer", "aria-label": "plugnplay location on Google Maps", children: /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("svg", { viewBox: "0 0 24 24", width: "18", height: "18", fill: "currentColor", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("path", { d: "M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" }) }) }),
-            /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("a", { className: "pnp-footer-social", href: WHATSAPP_URL, target: "_blank", rel: "noopener noreferrer", "aria-label": "Chat with plugnplay on WhatsApp", children: /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("svg", { viewBox: "0 0 24 24", width: "18", height: "18", fill: "currentColor", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("path", { d: "M12.04 2a9.9 9.9 0 0 0-8.45 15.07L2 22l5.07-1.33A9.92 9.92 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.13 15.08l-.3-.17-3 .79.8-2.92-.2-.31A8.1 8.1 0 0 1 12.04 3.8zM8.6 7.6c-.2 0-.5.07-.76.35-.26.28-1 1-1 2.4s1.03 2.8 1.17 3c.15.2 2 3.2 4.95 4.35 2.45.97 2.95.78 3.48.73.53-.05 1.7-.7 1.94-1.37.24-.67.24-1.25.17-1.37-.07-.12-.26-.2-.55-.34-.29-.15-1.7-.84-1.97-.94-.26-.1-.46-.15-.65.15-.2.29-.75.94-.92 1.13-.17.2-.34.22-.63.07-.29-.15-1.22-.45-2.32-1.43-.86-.77-1.44-1.71-1.6-2-.17-.29-.02-.45.13-.6.13-.13.29-.34.43-.5.15-.17.2-.29.29-.48.1-.2.05-.37-.02-.5-.07-.15-.65-1.6-.9-2.18-.23-.56-.47-.48-.65-.49h-.55z" }) }) })
+            /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("a", { className: "pnp-footer-social", href: "https://www.linkedin.com/company/plugnplay-solutions/", target: "_blank", rel: "noopener noreferrer", "aria-label": "Modullars on LinkedIn", children: /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("svg", { viewBox: "0 0 24 24", width: "18", height: "18", fill: "currentColor", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("path", { d: "M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11.5H3V9.75zm6.5 0h3.83v1.57h.06c.53-1 1.84-2.07 3.78-2.07 4.04 0 4.78 2.66 4.78 6.12v5.88h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.29h-4V9.75z" }) }) }),
+            /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("a", { className: "pnp-footer-social", href: "https://maps.app.goo.gl/CQkeHPcseGvWaudv5?g_st=aw", target: "_blank", rel: "noopener noreferrer", "aria-label": "Modullars location on Google Maps", children: /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("svg", { viewBox: "0 0 24 24", width: "18", height: "18", fill: "currentColor", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("path", { d: "M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" }) }) }),
+            /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("a", { className: "pnp-footer-social", href: WHATSAPP_URL, target: "_blank", rel: "noopener noreferrer", "aria-label": "Chat with Modullars on WhatsApp", children: /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("svg", { viewBox: "0 0 24 24", width: "18", height: "18", fill: "currentColor", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("path", { d: "M12.04 2a9.9 9.9 0 0 0-8.45 15.07L2 22l5.07-1.33A9.92 9.92 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.13 15.08l-.3-.17-3 .79.8-2.92-.2-.31A8.1 8.1 0 0 1 12.04 3.8zM8.6 7.6c-.2 0-.5.07-.76.35-.26.28-1 1-1 2.4s1.03 2.8 1.17 3c.15.2 2 3.2 4.95 4.35 2.45.97 2.95.78 3.48.73.53-.05 1.7-.7 1.94-1.37.24-.67.24-1.25.17-1.37-.07-.12-.26-.2-.55-.34-.29-.15-1.7-.84-1.97-.94-.26-.1-.46-.15-.65.15-.2.29-.75.94-.92 1.13-.17.2-.34.22-.63.07-.29-.15-1.22-.45-2.32-1.43-.86-.77-1.44-1.71-1.6-2-.17-.29-.02-.45.13-.6.13-.13.29-.34.43-.5.15-.17.2-.29.29-.48.1-.2.05-.37-.02-.5-.07-.15-.65-1.6-.9-2.18-.23-.56-.47-.48-.65-.49h-.55z" }) }) })
           ] })
         ] }),
         /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("nav", { className: "pnp-footer-nav", "aria-label": "Footer", children: [
@@ -16649,13 +16649,13 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           sectionLinks.map((n) => /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(Link2, { to: "/?section=" + n.id, children: n.label }, n.id))
         ] }),
         /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-footer-contact", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("a", { href: "mailto:sales@plugnplay-solutions.com", children: "sales@plugnplay-solutions.com" }),
+          /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("a", { href: "mailto:sales@modullars.com", children: "sales@modullars.com" }),
           /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("span", { children: "El-Nozha St, Heliopolis, Cairo Governorate, Egypt" }),
           /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("span", { children: "Serving the MEA region" }),
-          /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("span", { children: "plugnplay-solutions.com" })
+          /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("span", { children: "modullars.com" })
         ] })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("div", { className: "pnp-footer-base", children: "\xA9 2026 plugnplay. All rights reserved." })
+      /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("div", { className: "pnp-footer-base", children: "\xA9 2026 Modullars. All rights reserved." })
     ] });
   }
   function useTick(ms2) {
@@ -16685,21 +16685,21 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       { l: "Clients", i: "building" },
       { l: "Reports", i: "trend" }
     ];
-    const barCols = ["#4C00FF", "#8A5CFF", "#FFC2C2"];
+    const barCols = ["#4C02F9", "#8A5CFF", "#FFC2C2"];
     const bars = Array.from({ length: 14 }, (_2, i) => ({
       h: 46 + (wob(t * 0.7 + i * 0.9, 1, i) + 1) * 24,
       p: [0, 1, 2].map((m) => 1 + (wob(t * 0.8 + i * 1.5 + m * 2, 1, m) + 1) * 1.2)
     }));
     const C = 2 * Math.PI * 13;
     let acc = 0;
-    const arcs = [{ v: 0.52, c: "#4C00FF" }, { v: 0.31, c: "#FF5252" }, { v: 0.17, c: "#FFC2C2" }].map((s) => {
+    const arcs = [{ v: 0.52, c: "#4C02F9" }, { v: 0.31, c: "#FF5256" }, { v: 0.17, c: "#FFC2C2" }].map((s) => {
       const g = { len: s.v, off: acc, c: s.c };
       acc += s.v;
       return g;
     });
-    return /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-app", role: "img", "aria-label": "plugnplay platform dashboard, showing sample data", children: [
+    return /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-app", role: "img", "aria-label": "Modullars platform dashboard, showing sample data", children: [
       /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-app-side", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("div", { className: "pnp-app-brand", children: /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("img", { src: logo_lockup_dark_default, alt: "plugnplay" }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("div", { className: "pnp-app-brand", children: /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("img", { src: logo_lockup_dark_default, alt: "Modullars" }) }),
         nav.map((n) => /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: n.on ? "pnp-app-nav is-on" : "pnp-app-nav", children: [
           /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(LineIcon, { name: n.i }),
           n.l
@@ -16740,7 +16740,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
                   /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("text", { x: "17", y: "16.2", textAnchor: "middle", fontSize: "7", fontWeight: "700", fill: "#14141a", children: "12" }),
                   /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("text", { x: "17", y: "21.4", textAnchor: "middle", fontSize: "3.4", fill: "#8a8496", children: "open" })
                 ] }),
-                /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("div", { className: "pnp-app-leg", children: [["High", "#4C00FF", "2"], ["Medium", "#FF5252", "4"], ["Low", "#FFC2C2", "6"]].map((r) => /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("span", { children: [
+                /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("div", { className: "pnp-app-leg", children: [["High", "#4C02F9", "2"], ["Medium", "#FF5256", "4"], ["Low", "#FFC2C2", "6"]].map((r) => /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("span", { children: [
                   /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("i", { style: { background: r[1] } }),
                   r[0],
                   /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("b", { children: r[2] })
@@ -16796,7 +16796,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
               /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("span", { className: "pnp-h1-l1", children: "Payments that snap into place." }),
               /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("span", { className: "pnp-h1-l2", children: "Stay ready continuously." })
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("p", { className: "pnp-sub", children: "plugnplay helps financial institutions and enterprises scale securely, govern effectively, and innovate with confidence." }),
+            /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("p", { className: "pnp-sub", children: "Modullars helps financial institutions and enterprises scale securely, govern effectively, and innovate with confidence." }),
             /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-ctas", children: [
               /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)(Link2, { className: "pnp-cta", to: "/book", children: [
                 "Book a consultation",
@@ -16828,14 +16828,14 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         ] }, o.name)) }),
         /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("div", { className: "pnp-offer-foot", children: /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("span", { className: "pnp-offer-pill", children: [
           /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(LineIcon, { name: "flag" }),
-          "plugnplay Digital Payment Architecture"
+          "Modullars Digital Payment Architecture"
         ] }) })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("section", { className: "pnp-section", id: "why", children: [
         /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-why-banner", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("span", { className: "pnp-eyebrow", children: "Why plugnplay?" }),
-          /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("h2", { className: "pnp-why-title", children: "plugnplay payment architecture, built for speed and scale" }),
-          /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("p", { className: "pnp-why-intro", children: "Instead of rigid, monolithic legacy systems, plugnplay delivers pre-built, compliant payment and security building blocks. Pick only the capabilities you need, connect via unified APIs, and launch in record time." })
+          /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("span", { className: "pnp-eyebrow", children: "Why Modullars?" }),
+          /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("h2", { className: "pnp-why-title", children: "Modullars payment architecture, built for speed and scale" }),
+          /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("p", { className: "pnp-why-intro", children: "Instead of rigid, monolithic legacy systems, Modullars delivers pre-built, compliant payment and security building blocks. Pick only the capabilities you need, connect via unified APIs, and launch in record time." })
         ] }),
         /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("div", { className: "pnp-why-cards", children: advantageCards.map((a, idx) => /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: a.red ? "pnp-why-card pnp-why-card--red pnp-reveal" : "pnp-why-card pnp-reveal", style: { "--reveal-delay": idx * 90 + "ms" }, children: [
           /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("div", { className: "pnp-icon", children: /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(LineIcon, { name: a.icon }) }),
@@ -16880,7 +16880,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
             /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("div", { className: "pnp-icon", children: /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(LineIcon, { name: "compass" }) }),
             /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("h3", { className: "pnp-intro-title", children: "Core Positioning" }),
             /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("p", { className: "pnp-card-detail", children: [
-              "plugnplay is a specialized Digital Payments and Digital Transformation consulting firm enabling financial institutions and enterprises to ",
+              "Modullars is a specialized Digital Payments and Digital Transformation consulting firm enabling financial institutions and enterprises to ",
               /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("span", { className: "pnp-intro-mark", children: "scale securely, govern effectively, and innovate sustainably." })
             ] })
           ] }),
@@ -16955,7 +16955,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     ] });
   }
   var WHATSAPP_NUMBER = "201125533666";
-  var WHATSAPP_TEXT = "Hello plugnplay, I'd like to talk about payments.";
+  var WHATSAPP_TEXT = "Hello Modullars, I'd like to talk about payments.";
   var WHATSAPP_URL = "https://wa.me/" + WHATSAPP_NUMBER + "?" + new URLSearchParams({ text: WHATSAPP_TEXT }).toString();
   var servicePages = [
     {
@@ -18217,7 +18217,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         ] }),
         /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-roles", children: [
           /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-offer-card", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("h3", { className: "pnp-offer-title", children: "plugnplay" }),
+            /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("h3", { className: "pnp-offer-title", children: "Modullars" }),
             /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("ul", { className: "pnp-ticks", children: s.roles.us.map((x2) => /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("li", { children: x2 }, x2)) })
           ] }),
           /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-offer-card pnp-offer-card--red", children: [
@@ -18332,7 +18332,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       f2.notes ? "" : "",
       f2.notes ? "Notes: " + f2.notes : ""
     ].filter((l2, i, a) => l2 !== "" || i > 0 && a[i - 1] !== "").join("\n");
-    const href = "mailto:maged@plugnplay-solutions.com?subject=" + encodeURIComponent("Consultation request: " + f2.company) + "&body=" + encodeURIComponent(body);
+    const href = "mailto:maged@modullars.com?subject=" + encodeURIComponent("Consultation request: " + f2.company) + "&body=" + encodeURIComponent(body);
     return /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)(import_jsx_runtime30.Fragment, { children: [
       /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-hero pnp-hero--compact pnp-hero--sp", children: [
         /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(PlusBg, { id: "pnp-plus-bk" }),
@@ -18437,7 +18437,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           ] }),
           /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("label", { className: "pnp-bk-check", children: [
             /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("input", { type: "checkbox", checked: ok, onChange: (e2) => setOk(e2.target.checked) }),
-            /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("span", { children: "I understand this opens my email app with these details ready to send to maged@plugnplay-solutions.com. Nothing is sent until I press send there." })
+            /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("span", { children: "I understand this opens my email app with these details ready to send to maged@modullars.com. Nothing is sent until I press send there." })
           ] }),
           /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-bk-nav", children: [
             /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("button", { type: "button", className: "pnp-bk-back", onClick: () => setStep(1), children: "Back" }),
@@ -18490,7 +18490,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const { isAr } = useLang();
     import_react32.default.useEffect(() => {
       window.scrollTo(0, 0);
-      document.title = (isAr ? ui2.indexTitle.ar : ui2.indexTitle.en) + " | plugnplay";
+      document.title = (isAr ? ui2.indexTitle.ar : ui2.indexTitle.en) + " | Modullars";
     }, [isAr]);
     return /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)(import_jsx_runtime30.Fragment, { children: [
       /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-hero pnp-hero--compact pnp-hero--sp", children: [
