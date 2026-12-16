@@ -12138,12 +12138,15 @@ html.pnp-narrow .pnp-section-head {
 }
 
 /* The mission highlight is one unbreakable phrase, and on a phone it is wider
-   than its card, which pushed the whole page sideways. Let it wrap there and
-   keep the pill on each line. */
+   than its card, which pushed the whole page sideways. Below 760px drop the
+   pill and let the phrase wrap as bold white text. */
 @media (max-width: 760px) {
   .pnp-purpose-mark {
     white-space: normal;
-    -webkit-box-decoration-break: clone;
-    box-decoration-break: clone;
+    background: none;
+    padding: 0;
+    border-radius: 0;
+    font-weight: 700;
+    color: #ffffff;
   }
 }
