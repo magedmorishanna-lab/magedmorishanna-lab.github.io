@@ -128,3 +128,38 @@ html[dir="rtl"] section:has(.pnp-carousel-wrap) {
     transition: none;
   }
 }
+
+/* Controls sit in one row under the slide: prev, dots, next, centred. */
+.pnp-carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 18px;
+}
+.pnp-carousel-controls .pnp-carousel-dots {
+  margin-top: 0;
+}
+.pnp-carousel-controls .pnp-carousel-arrow {
+  position: static;
+  transform: none;
+  inset: auto;
+}
+/* Desktop: the slide is the full width of the page frame, edge to edge, no max width.
+   The 4:5 ratio keeps its shape, so the section simply gets taller. */
+@media (min-width: 861px) {
+  /* left/transform are set from JS in pixels: in Arabic the page runs right to
+     left, and a percentage offset landed the slide 120px off centre. */
+  .pnp-carousel-stage {
+    position: relative;
+    left: auto;
+    transform: none;
+    width: var(--pnp-bleed-w, 100vw);
+  }
+  .pnp-carousel-viewport {
+    width: 100%;
+    max-width: none;
+    margin-inline: 0;
+    border-radius: 0;
+  }
+}
