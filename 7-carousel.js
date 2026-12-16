@@ -118,6 +118,14 @@
     if (!src) return;
     img.src = src;
     preloaded[src] = true;
+    img.addEventListener("error", function retry() {
+      img.removeEventListener("error", retry);
+      if (img.getAttribute("data-pnp-retry") === "1") return;
+      img.setAttribute("data-pnp-retry", "1");
+      setTimeout(function () {
+        img.src = src + (src.indexOf("?") < 0 ? "?" : "&") + "r=" + Date.now();
+      }, 400);
+    });
   }
 
   function preloadAll(slides) {
@@ -224,8 +232,27 @@
     active = instance;
   }
 
+  /* The page also ships a prerendered copy of the whole page as direct children of
+     <body>, for readers without JS. Once the app has rendered, that copy is dead
+     weight, and it does not scroll with the app (the app scrolls inside its own
+     fixed frame), so its client-logo strip sits parked mid-viewport and paints over
+     whatever the app is showing. Hide the copy once the app is up; with JS off it
+     stays, which is the point of it. */
+  function hidePrerenderResidue() {
+    if (!document.querySelector("#root .pnp-page") || !document.body) return;
+    var kids = document.body.children;
+    for (var i = 0; i < kids.length; i++) {
+      var el = kids[i];
+      if (el.id === "root" || el.tagName === "SCRIPT" || el.tagName === "STYLE") continue;
+      if (el.getAttribute("data-pnp-residue") === "1") continue;
+      el.setAttribute("data-pnp-residue", "1");
+      el.style.display = "none";
+    }
+  }
+
   /* Keep exactly one carousel, sitting in the slot the app uses for the old cards. */
   function mount() {
+    hidePrerenderResidue();
     var quad = document.querySelector(".pnp-quad-wrap");
     var wraps = [].slice.call(document.querySelectorAll(".pnp-carousel-wrap"));
     if (wraps.length > 1) {
