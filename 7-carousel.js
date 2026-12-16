@@ -155,9 +155,57 @@
     });
   }
 
+  /* Desktop takes the slide edge to edge, so the arrows cannot sit in a gutter any
+     more. Put prev, the dots and next in one row under the slide. */
+  function layOutControls(root) {
+    var stage = root.querySelector(".pnp-carousel-stage");
+    var dots = root.querySelector(".pnp-carousel-dots");
+    var prev = root.querySelector(".pnp-carousel-arrow--prev");
+    var next = root.querySelector(".pnp-carousel-arrow--next");
+    if (!stage || !dots || !prev || !next) return;
+    var controls = root.querySelector(".pnp-carousel-controls");
+    if (!controls) {
+      controls = el("div", "pnp-carousel-controls");
+      dots.parentNode.insertBefore(controls, dots);
+    }
+    if (controls.firstChild !== prev) controls.appendChild(prev);
+    if (dots.parentNode !== controls) controls.appendChild(dots);
+    if (controls.lastChild !== next) controls.appendChild(next);
+  }
+
+  /* The page scrolls inside its own frame, so the slide's full width is the frame's
+     width, not 100vw (which would count the scrollbar and add a sideways scroll). */
+  function fitBleed(root) {
+    var car = root.querySelector(".pnp-carousel") || root;
+    var stage = root.querySelector(".pnp-carousel-stage");
+    var s = car.parentElement;
+    while (s && !/(auto|scroll)/.test(getComputedStyle(s).overflowY)) s = s.parentElement;
+    if (!s || !s.clientWidth || !stage) return;
+    var w = s.clientWidth;
+    car.style.setProperty("--pnp-bleed-w", w + "px");
+    if (window.matchMedia && !window.matchMedia("(min-width: 861px)").matches) {
+      stage.style.width = "";
+      stage.style.transform = "";
+      return;
+    }
+    stage.style.width = w + "px";
+    stage.style.transform = "none";
+    var d = s.getBoundingClientRect().left - stage.getBoundingClientRect().left;
+    stage.style.transform = "translateX(" + d + "px)";
+  }
+
   function wire(root) {
     if (!root || root.getAttribute("data-pnp-ready") === "1") return;
     root.setAttribute("data-pnp-ready", "1");
+    layOutControls(root);
+    fitBleed(root);
+    if (!window._pnpBleedBound) {
+      window._pnpBleedBound = true;
+      window.addEventListener("resize", function () {
+        var r = document.querySelector(".pnp-carousel-wrap");
+        if (r) fitBleed(r);
+      });
+    }
     var slides = [].slice.call(root.querySelectorAll(".pnp-carousel-slide"));
     var dots = [].slice.call(root.querySelectorAll(".pnp-carousel-dot"));
     var view = root.querySelector(".pnp-carousel-viewport");
