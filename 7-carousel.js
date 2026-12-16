@@ -24,8 +24,8 @@
     return "en";
   }
 
-  function srcFor(l, i) {
-    return "/assets/carousel/" + l + "-0" + i + ".png";
+  function srcFor(l, i, ext) {
+    return "/assets/carousel/" + l + "-0" + i + "." + (ext || "png");
   }
 
   function svg(path) {
@@ -66,6 +66,12 @@
       slide.setAttribute("role", "group");
       slide.setAttribute("aria-roledescription", "slide");
       slide.setAttribute("aria-label", i + " / " + COUNT);
+      var pic = document.createElement("picture");
+      var webp = document.createElement("source");
+      webp.type = "image/webp";
+      if (i === 1) webp.srcset = srcFor(l, i, "webp");
+      else webp.setAttribute("data-srcset", srcFor(l, i, "webp"));
+      pic.appendChild(webp);
       var img = document.createElement("img");
       img.alt = (l === "ar" ? "\u0645\u0648\u062f\u0644\u0627\u0631\u0632\u060c \u0627\u0644\u0634\u0631\u064a\u062d\u0629 " : "Modullars, slide ") + i + (l === "ar" ? " \u0645\u0646 " + COUNT : " of " + COUNT);
       img.width = 1080;
@@ -77,7 +83,8 @@
       } else {
         img.setAttribute("data-src", srcFor(l, i));
       }
-      slide.appendChild(img);
+      pic.appendChild(img);
+      slide.appendChild(pic);
       view.appendChild(slide);
     }
     var prev = el("button", "pnp-carousel-arrow pnp-carousel-arrow--prev");
@@ -116,6 +123,10 @@
     if (!img || img.getAttribute("src")) return;
     var src = img.getAttribute("data-src");
     if (!src) return;
+    var srcEl = img.parentNode && img.parentNode.tagName === "PICTURE" ? img.parentNode.querySelector("source") : null;
+    if (srcEl && srcEl.getAttribute("data-srcset") && !srcEl.getAttribute("srcset")) {
+      srcEl.setAttribute("srcset", srcEl.getAttribute("data-srcset"));
+    }
     img.src = src;
     preloaded[src] = true;
     img.addEventListener("error", function retry() {
