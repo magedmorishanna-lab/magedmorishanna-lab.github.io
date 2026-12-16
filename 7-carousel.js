@@ -1,0 +1,281 @@
+/* Modullars slide carousel behaviour (Dec 16, 2026).
+   The static markup carries the first slide so the section still reads with JS off.
+   When the app re-renders the home page it draws its own version of the old four cards,
+   so this script keeps the carousel in that slot and hides the cards. */
+(function () {
+  var INTERVAL = 5000;
+  var SWIPE_MIN = 40;
+  var COUNT = 6;
+  var LABELS = {
+    en: { region: "Modullars overview", prev: "Previous slide", next: "Next slide", dot: "Go to slide " },
+    ar: { region: "\u0646\u0638\u0631\u0629 \u0639\u0627\u0645\u0629 \u0639\u0644\u0649 \u0645\u0648\u062f\u0644\u0627\u0631\u0632", prev: "\u0627\u0644\u0634\u0631\u064a\u062d\u0629 \u0627\u0644\u0633\u0627\u0628\u0642\u0629", next: "\u0627\u0644\u0634\u0631\u064a\u062d\u0629 \u0627\u0644\u062a\u0627\u0644\u064a\u0629", dot: "\u0627\u0646\u062a\u0642\u0644 \u0625\u0644\u0649 \u0627\u0644\u0634\u0631\u064a\u062d\u0629 " }
+  };
+  var reduced = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  var observer = null;
+  var pending = null;
+  var active = null;
+  var visibilityBound = false;
+  var preloaded = {};
+
+  function lang() {
+    var l = (document.documentElement.getAttribute("lang") || "en").toLowerCase();
+    if (l.indexOf("ar") === 0) return "ar";
+    if (location.pathname.indexOf("/ar") === 0) return "ar";
+    return "en";
+  }
+
+  function srcFor(l, i) {
+    return "/assets/carousel/" + l + "-0" + i + ".png";
+  }
+
+  function svg(path) {
+    var s = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    s.setAttribute("viewBox", "0 0 24 24");
+    s.setAttribute("width", "18");
+    s.setAttribute("height", "18");
+    s.setAttribute("fill", "none");
+    s.setAttribute("stroke", "currentColor");
+    s.setAttribute("stroke-width", "2.4");
+    s.setAttribute("stroke-linecap", "round");
+    s.setAttribute("stroke-linejoin", "round");
+    s.setAttribute("aria-hidden", "true");
+    var p = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    p.setAttribute("d", path);
+    s.appendChild(p);
+    return s;
+  }
+
+  function el(tag, cls) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    return n;
+  }
+
+  function build(l) {
+    var t = LABELS[l];
+    var wrap = el("div", "pnp-carousel-wrap");
+    wrap.setAttribute("data-pnp-carousel", "1");
+    var car = el("div", "pnp-carousel");
+    car.setAttribute("role", "region");
+    car.setAttribute("aria-roledescription", "carousel");
+    car.setAttribute("aria-label", t.region);
+    var stage = el("div", "pnp-carousel-stage");
+    var view = el("div", "pnp-carousel-viewport");
+    for (var i = 1; i <= COUNT; i++) {
+      var slide = el("div", "pnp-carousel-slide" + (i === 1 ? " is-active" : ""));
+      slide.setAttribute("role", "group");
+      slide.setAttribute("aria-roledescription", "slide");
+      slide.setAttribute("aria-label", i + " / " + COUNT);
+      var img = document.createElement("img");
+      img.src = srcFor(l, i);
+      img.alt = (l === "ar" ? "\u0645\u0648\u062f\u0644\u0627\u0631\u0632\u060c \u0627\u0644\u0634\u0631\u064a\u062d\u0629 " : "Modullars, slide ") + i + (l === "ar" ? " \u0645\u0646 " + COUNT : " of " + COUNT);
+      img.width = 1080;
+      img.height = 1350;
+      img.decoding = "async";
+      if (i === 1) {
+        img.setAttribute("fetchpriority", "high");
+      } else {
+        img.loading = "lazy";
+      }
+      slide.appendChild(img);
+      view.appendChild(slide);
+    }
+    var prev = el("button", "pnp-carousel-arrow pnp-carousel-arrow--prev");
+    prev.type = "button";
+    prev.setAttribute("aria-label", t.prev);
+    prev.appendChild(svg("M15 5l-7 7 7 7"));
+    var next = el("button", "pnp-carousel-arrow pnp-carousel-arrow--next");
+    next.type = "button";
+    next.setAttribute("aria-label", t.next);
+    next.appendChild(svg("M9 5l7 7-7 7"));
+    var dots = el("div", "pnp-carousel-dots");
+    dots.setAttribute("role", "tablist");
+    for (var j = 1; j <= COUNT; j++) {
+      var d = el("button", "pnp-carousel-dot" + (j === 1 ? " is-active" : ""));
+      d.type = "button";
+      d.setAttribute("role", "tab");
+      d.setAttribute("aria-label", t.dot + j);
+      d.setAttribute("aria-selected", j === 1 ? "true" : "false");
+      dots.appendChild(d);
+    }
+    stage.appendChild(view);
+    stage.appendChild(prev);
+    stage.appendChild(next);
+    car.appendChild(stage);
+    car.appendChild(dots);
+    wrap.appendChild(car);
+    return wrap;
+  }
+
+  function preload(slides, n) {
+    var s = slides[((n % slides.length) + slides.length) % slides.length];
+    var img = s && s.querySelector("img");
+    if (!img) return;
+    var src = img.getAttribute("src");
+    if (!src || preloaded[src]) return;
+    preloaded[src] = true;
+    var im = new Image();
+    im.decoding = "async";
+    im.src = src;
+  }
+
+  function bindVisibility() {
+    if (visibilityBound) return;
+    visibilityBound = true;
+    document.addEventListener("visibilitychange", function () {
+      if (!active) return;
+      if (document.hidden) active.stop();
+      else active.start();
+    });
+  }
+
+  function wire(root) {
+    if (!root || root.getAttribute("data-pnp-ready") === "1") return;
+    root.setAttribute("data-pnp-ready", "1");
+    var slides = [].slice.call(root.querySelectorAll(".pnp-carousel-slide"));
+    var dots = [].slice.call(root.querySelectorAll(".pnp-carousel-dot"));
+    var view = root.querySelector(".pnp-carousel-viewport");
+    if (!view || !slides.length) return;
+    var i = 0;
+    var timer = null;
+    var paused = false;
+
+    function show(n) {
+      i = ((n % slides.length) + slides.length) % slides.length;
+      slides.forEach(function (s, k) {
+        s.classList.toggle("is-active", k === i);
+        s.setAttribute("aria-hidden", k === i ? "false" : "true");
+      });
+      dots.forEach(function (d, k) {
+        d.classList.toggle("is-active", k === i);
+        d.setAttribute("aria-selected", k === i ? "true" : "false");
+      });
+      preload(slides, i + 1);
+    }
+
+    function start() {
+      if (reduced || paused || document.hidden) return;
+      stop();
+      timer = setInterval(function () { show(i + 1); }, INTERVAL);
+    }
+
+    function stop() {
+      if (timer) { clearInterval(timer); timer = null; }
+    }
+
+    function pause() { paused = true; stop(); }
+    function resume() { paused = false; start(); }
+
+    var prevBtn = root.querySelector(".pnp-carousel-arrow--prev");
+    var nextBtn = root.querySelector(".pnp-carousel-arrow--next");
+    if (prevBtn) prevBtn.addEventListener("click", function () { show(i - 1); start(); });
+    if (nextBtn) nextBtn.addEventListener("click", function () { show(i + 1); start(); });
+    dots.forEach(function (d, k) {
+      d.addEventListener("click", function () { show(k); start(); });
+    });
+    root.addEventListener("mouseenter", pause);
+    root.addEventListener("mouseleave", resume);
+    root.addEventListener("focusin", pause);
+    root.addEventListener("focusout", resume);
+
+    var startX = null, startY = null, tracking = false;
+    view.addEventListener("pointerdown", function (e) {
+      if (e.pointerType === "mouse") return;
+      startX = e.clientX; startY = e.clientY; tracking = true; pause();
+    });
+    view.addEventListener("pointerup", function (e) {
+      if (!tracking) return;
+      tracking = false;
+      var dx = e.clientX - startX;
+      var dy = e.clientY - startY;
+      if (Math.abs(dx) > SWIPE_MIN && Math.abs(dx) > Math.abs(dy)) show(i + (dx < 0 ? 1 : -1));
+      resume();
+    });
+    view.addEventListener("pointercancel", function () { tracking = false; resume(); });
+    view.addEventListener("touchstart", pause, { passive: true });
+    view.addEventListener("touchend", resume, { passive: true });
+
+    show(0);
+    start();
+    bindVisibility();
+
+    var instance = {
+      root: root,
+      show: show,
+      start: start,
+      stop: stop,
+      destroy: function () {
+        stop();
+        root.removeAttribute("data-pnp-ready");
+        if (active === instance) active = null;
+      }
+    };
+    root._pnpCarousel = instance;
+    active = instance;
+  }
+
+  /* Keep exactly one carousel, sitting in the slot the app uses for the old cards. */
+  function mount() {
+    var quad = document.querySelector(".pnp-quad-wrap");
+    var wraps = [].slice.call(document.querySelectorAll(".pnp-carousel-wrap"));
+    if (wraps.length > 1) {
+      wraps.slice(1).forEach(function (extra) {
+        if (extra._pnpCarousel) extra._pnpCarousel.destroy();
+        if (extra.parentNode) extra.parentNode.removeChild(extra);
+      });
+    }
+    var car = wraps[0] || null;
+    if (!quad) {
+      if (car) wire(car);
+      return false;
+    }
+    if (!car) car = build(lang());
+    if (car.nextElementSibling !== quad) quad.parentNode.insertBefore(car, quad);
+    quad.hidden = true;
+    quad.style.display = "none";
+    quad.setAttribute("data-pnp-swapped", "1");
+    wire(car);
+    return true;
+  }
+
+  function schedule() {
+    if (pending) return;
+    pending = setTimeout(function () {
+      pending = null;
+      mount();
+    }, 0);
+  }
+
+  function watch() {
+    if (!window.MutationObserver || observer) return;
+    observer = new MutationObserver(schedule);
+    observer.observe(document.body || document.documentElement, { childList: true, subtree: true });
+  }
+
+  function unwatch() {
+    if (pending) { clearTimeout(pending); pending = null; }
+    if (!observer) return;
+    observer.disconnect();
+    observer = null;
+    if (active) active.stop();
+  }
+
+  function boot() {
+    var stat = document.querySelector(".pnp-carousel-wrap");
+    if (stat) wire(stat);
+    mount();
+    watch();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot);
+  } else {
+    boot();
+  }
+  window.addEventListener("load", mount);
+  window.addEventListener("pageshow", function () { mount(); watch(); });
+  window.addEventListener("pagehide", unwatch);
+  document.addEventListener("visibilitychange", function () {
+    if (!document.hidden) watch();
+  });
+})();

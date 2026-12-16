@@ -1,0 +1,130 @@
+/* Modullars slide carousel, replaces the "4 systems in 1 platform" cards (Dec 16, 2026) */
+/* The app redraws the old four cards after load. Keep them out of the first paint so they
+   can never flash before the carousel takes their slot. */
+.pnp-quad-wrap {
+  display: none !important;
+}
+.pnp-carousel-wrap {
+  margin: 6px 0 44px;
+  --pnp-carousel-max: 600px;
+}
+.pnp-carousel {
+  position: relative;
+}
+.pnp-carousel-stage {
+  position: relative;
+}
+.pnp-carousel-viewport {
+  position: relative;
+  width: min(100%, var(--pnp-carousel-max));
+  margin-inline: auto;
+  aspect-ratio: 1080 / 1350;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #f2effc;
+  box-shadow: 0 18px 46px rgba(20, 0, 80, 0.16);
+  touch-action: pan-y;
+}
+.pnp-carousel-slide {
+  position: absolute;
+  inset: 0;
+  display: none;
+  margin: 0;
+}
+.pnp-carousel-slide.is-active {
+  display: block;
+}
+.pnp-carousel-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* Arrows live outside the slide, in the gutter, so they never cover the artwork. */
+.pnp-carousel-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #4c02f9;
+  cursor: pointer;
+  box-shadow: 0 8px 22px rgba(20, 0, 80, 0.18);
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+  z-index: 2;
+}
+.pnp-carousel-arrow:hover {
+  background: #f7f5ff;
+  box-shadow: 0 10px 26px rgba(20, 0, 80, 0.24);
+}
+.pnp-carousel-arrow--prev {
+  inset-inline-start: max(4px, calc(50% - var(--pnp-carousel-max) / 2 - 58px));
+}
+.pnp-carousel-arrow--next {
+  inset-inline-end: max(4px, calc(50% - var(--pnp-carousel-max) / 2 - 58px));
+}
+html[dir="rtl"] .pnp-carousel-arrow svg {
+  transform: scaleX(-1);
+}
+.pnp-carousel-arrow:focus-visible,
+.pnp-carousel-dot:focus-visible {
+  outline: 3px solid #4c02f9;
+  outline-offset: 2px;
+}
+.pnp-carousel-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+.pnp-carousel-dot {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(76, 2, 249, 0.25);
+  cursor: pointer;
+  transition: width 0.2s ease, background 0.2s ease;
+}
+.pnp-carousel-dot.is-active {
+  width: 24px;
+  background: #4c02f9;
+}
+/* Arabic page only: the dark block above this section paints lower than its own box on /ar/,
+   so the eyebrow chip needs extra room to clear it (English page needs none). */
+html[dir="rtl"] section:has(.pnp-carousel-wrap) {
+  padding-top: 64px;
+}
+/* No gutter on narrow screens: swipe and the dots carry it. */
+@media (max-width: 860px) {
+  .pnp-carousel-arrow {
+    display: none;
+  }
+}
+@media (max-width: 700px) {
+  .pnp-carousel-wrap {
+    margin: 4px 0 36px;
+  }
+  .pnp-carousel-viewport {
+    width: 100%;
+    border-radius: 16px;
+  }
+  .pnp-carousel-dots {
+    margin-top: 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pnp-carousel-arrow,
+  .pnp-carousel-dot {
+    transition: none;
+  }
+}
