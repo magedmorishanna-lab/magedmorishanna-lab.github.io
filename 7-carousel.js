@@ -67,15 +67,15 @@
       slide.setAttribute("aria-roledescription", "slide");
       slide.setAttribute("aria-label", i + " / " + COUNT);
       var img = document.createElement("img");
-      img.src = srcFor(l, i);
       img.alt = (l === "ar" ? "\u0645\u0648\u062f\u0644\u0627\u0631\u0632\u060c \u0627\u0644\u0634\u0631\u064a\u062d\u0629 " : "Modullars, slide ") + i + (l === "ar" ? " \u0645\u0646 " + COUNT : " of " + COUNT);
       img.width = 1080;
       img.height = 1350;
       img.decoding = "async";
       if (i === 1) {
+        img.src = srcFor(l, i);
         img.setAttribute("fetchpriority", "high");
       } else {
-        img.loading = "lazy";
+        img.setAttribute("data-src", srcFor(l, i));
       }
       slide.appendChild(img);
       view.appendChild(slide);
@@ -107,16 +107,23 @@
     return wrap;
   }
 
-  function preload(slides, n) {
+  /* Give a slide its source so the browser starts fetching it, even while it is
+     display:none. A lazy-loaded image inside a hidden slide never starts loading,
+     which is why the sources are attached here instead of with loading="lazy". */
+  function ensureSrc(slides, n) {
     var s = slides[((n % slides.length) + slides.length) % slides.length];
     var img = s && s.querySelector("img");
-    if (!img) return;
-    var src = img.getAttribute("src");
-    if (!src || preloaded[src]) return;
+    if (!img || img.getAttribute("src")) return;
+    var src = img.getAttribute("data-src");
+    if (!src) return;
+    img.src = src;
     preloaded[src] = true;
-    var im = new Image();
-    im.decoding = "async";
-    im.src = src;
+  }
+
+  function preloadAll(slides) {
+    slides.forEach(function (s, k) {
+      setTimeout(function () { ensureSrc(slides, k); }, 300 * k);
+    });
   }
 
   function bindVisibility() {
@@ -150,7 +157,8 @@
         d.classList.toggle("is-active", k === i);
         d.setAttribute("aria-selected", k === i ? "true" : "false");
       });
-      preload(slides, i + 1);
+      ensureSrc(slides, i);
+      ensureSrc(slides, i + 1);
     }
 
     function start() {
@@ -198,6 +206,8 @@
     show(0);
     start();
     bindVisibility();
+    if (document.readyState === "complete") preloadAll(slides);
+    else window.addEventListener("load", function () { preloadAll(slides); });
 
     var instance = {
       root: root,
