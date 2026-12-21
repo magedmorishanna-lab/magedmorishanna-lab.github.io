@@ -17154,6 +17154,26 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       !q2 ? /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("div", { className: "pnp-search-hint", children: isAr ? "\u064A\u0634\u0645\u0644 \u0627\u0644\u0628\u062D\u062B \u0627\u0644\u0645\u0642\u0627\u0644\u0627\u062A \u0648\u0635\u0641\u062D\u0627\u062A \u0627\u0644\u062E\u062F\u0645\u0627\u062A." : "Searches the articles and the service pages." }) : null
     ] }) });
   }
+  function ThemeToggle() {
+    const [theme, setTheme] = import_react32.default.useState(() => document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light");
+    import_react32.default.useEffect(() => {
+      document.documentElement.setAttribute("data-theme", theme);
+      try {
+        window.localStorage.setItem("pnp-theme", theme);
+      } catch (e) {}
+    }, [theme]);
+    const dark = theme === "dark";
+    const ar = document.documentElement.lang === "ar";
+    const label = dark ? ar ? "\u0627\u0644\u062a\u0628\u062f\u064a\u0644 \u0625\u0644\u0649 \u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u0641\u0627\u062a\u062d" : "Switch to light theme" : ar ? "\u0627\u0644\u062a\u0628\u062f\u064a\u0644 \u0625\u0644\u0649 \u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u062f\u0627\u0643\u0646" : "Switch to dark theme";
+    return /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("button", { type: "button", className: "pnp-theme-btn", "aria-label": label, title: label, "aria-pressed": dark, onClick: () => setTheme(dark ? "light" : "dark"), children: [
+      /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("svg", { className: "pnp-theme-moon", viewBox: "0 0 24 24", width: "17", height: "17", fill: "none", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("path", { d: "M20.5 14.4A8.6 8.6 0 0 1 9.6 3.5 8.6 8.6 0 1 0 20.5 14.4Z" }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("svg", { className: "pnp-theme-sun", viewBox: "0 0 24 24", width: "17", height: "17", fill: "none", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round", "aria-hidden": "true", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("circle", { cx: "12", cy: "12", r: "4.2" }),
+        /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("path", { d: "M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6" })
+      ] })
+    ] });
+  }
+
   function Header() {
     const [menuOpen, setMenuOpen] = import_react32.default.useState(false);
     const [solid, setSolid] = import_react32.default.useState(false);
@@ -17288,10 +17308,14 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         sectionLinks.map((n) => onHome ? /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("button", { type: "button", className: "pnp-navbtn", onClick: () => {
           close();
           scrollToId(n.id);
-        }, children: n.label }, n.id) : /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(Link2, { to: "/?section=" + n.id, onClick: close, children: n.label }, n.id))
+        }, children: n.label }, n.id) : /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(Link2, { to: "/?section=" + n.id, onClick: close, children: n.label }, n.id)),
+        /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-theme-row", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("span", { children: isAr ? "\u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u062f\u0627\u0643\u0646" : "Dark mode" }),
+          /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(ThemeToggle, {})
+        ] })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("div", { className: "pnp-actions", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("button", { type: "button", className: searchOpen ? "pnp-search-btn is-open" : "pnp-search-btn", "aria-label": isAr ? "\u0628\u062D\u062B" : "Search", "aria-expanded": searchOpen, onClick: () => setSearchOpen(!searchOpen), children: /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("svg", { viewBox: "0 0 24 24", width: "18", height: "18", fill: "none", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round", "aria-hidden": "true", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(ThemeToggle, {}), /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("button", { type: "button", className: searchOpen ? "pnp-search-btn is-open" : "pnp-search-btn", "aria-label": isAr ? "\u0628\u062D\u062B" : "Search", "aria-expanded": searchOpen, onClick: () => setSearchOpen(!searchOpen), children: /* @__PURE__ */ (0, import_jsx_runtime30.jsxs)("svg", { viewBox: "0 0 24 24", width: "18", height: "18", fill: "none", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round", "aria-hidden": "true", children: [
           /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("circle", { cx: "11", cy: "11", r: "7" }),
           /* @__PURE__ */ (0, import_jsx_runtime30.jsx)("path", { d: "M20 20l-4.2-4.2" })
         ] }) }),

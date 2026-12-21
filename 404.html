@@ -3,10 +3,12 @@
 <head>
 <base href="/">
 <meta charset="utf-8">
+<script>try{if(localStorage.getItem("pnp-theme")==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Page not found | Modullars</title>
 <meta name="robots" content="noindex,follow">
 <link rel="stylesheet" href="/main.css">
+<link rel="stylesheet" href="/theme.css?v=1">
 <script>
   window.configuration = { documents: [], hasStyles: true, host: "", lease: "", origin: "", styleAssets: [] };
   (function () {
@@ -28,6 +30,6 @@
 </head>
 <body>
 <div id="root"></div>
-<script type="module" src="/main.js"></script>
+<script type="module" src="/main.js?v=2"></script>
 </body>
 </html>
