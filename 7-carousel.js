@@ -309,10 +309,96 @@
     }
   }
 
+
+  /* The English home page now shows a real "How It Works" section where the app
+     still draws the old four cards. Build it as a sibling of the cards (never by
+     replacing the app's own nodes, which React owns) and hide the old head. */
+  var HOW_CSS = "#how-it-works .pnp-how-pill{display:inline-flex;align-items:center;gap:9px}" +
+    "#how-it-works .pnp-how-dot{width:8px;height:8px;border-radius:50%;background:#04E4AE;display:inline-block;flex:none}" +
+    "#how-it-works .pnp-how-h2{font-size:clamp(34px,4vw,52px);line-height:1.06;letter-spacing:-0.026em;margin:18px 0 0}" +
+    "#how-it-works .pnp-how-h2 span{display:block}" +
+    "#how-it-works .pnp-how-l2{color:#4C02F9}" +
+    "#how-it-works .pnp-how-rule{width:56px;height:3px;border-radius:999px;background:#04E4AE;margin:26px auto 0}" +
+    "#how-it-works .pnp-how-steps{display:grid;gap:14px;max-width:940px;margin:34px auto 0}" +
+    "#how-it-works .pnp-how-card{display:flex;align-items:center;gap:22px;background:#fff;border:1.5px solid #e9e2ff;border-left:3px solid #FF5256;border-radius:18px;padding:20px 26px;box-shadow:0 14px 34px rgba(28,18,64,.08)}" +
+    "#how-it-works .pnp-how-num{flex:none;width:54px;height:54px;border-radius:16px;background:#04E4AE;color:#06302a;display:flex;align-items:center;justify-content:center;font-family:Comfortaa,sans-serif;font-weight:700;font-size:18px}" +
+    "#how-it-works .pnp-how-title{margin:0;font-family:Comfortaa,sans-serif;font-weight:700;font-size:22px;line-height:1.3;color:#14141a}" +
+    "@media (max-width:860px){#how-it-works .pnp-how-h2{font-size:clamp(31px,8vw,44px)}#how-it-works .pnp-how-card{gap:16px;padding:16px 18px;border-radius:16px}#how-it-works .pnp-how-num{width:46px;height:46px;border-radius:13px;font-size:16px}#how-it-works .pnp-how-title{font-size:18px}}" +
+    "@media (max-width:420px){#how-it-works .pnp-how-title{font-size:17px}}" +
+    'html[data-theme="dark"] #how-it-works .pnp-how-l2{color:#a488ff}' +
+    'html[data-theme="dark"] #how-it-works .pnp-how-card{background:#14121c;border-color:rgba(255,255,255,.12);border-left-color:#FF5256;box-shadow:0 14px 34px rgba(0,0,0,.35)}' +
+    'html[data-theme="dark"] #how-it-works .pnp-how-title{color:#f5f3ff}' +
+    'html[data-theme="dark"] #how-it-works .pnp-how-num{color:#04140f}';
+
+  function ensureHowStyles() {
+    if (document.getElementById("pnp-how-css")) return;
+    var st = document.createElement("style");
+    st.id = "pnp-how-css";
+    st.appendChild(document.createTextNode(HOW_CSS));
+    document.head.appendChild(st);
+  }
+
+  function buildHow() {
+    var box = el("div", "pnp-how");
+    box.id = "how-it-works";
+    var head = el("div", "pnp-section-head");
+    var pill = el("span", "pnp-pill pnp-how-pill");
+    var dot = el("span", "pnp-how-dot");
+    pill.appendChild(dot);
+    pill.appendChild(document.createTextNode("How It Works"));
+    var h = el("h2", "pnp-h2 pnp-how-h2");
+    var l1 = el("span");
+    l1.appendChild(document.createTextNode("Three steps"));
+    var l2 = el("span", "pnp-how-l2");
+    l2.appendChild(document.createTextNode("and everything runs"));
+    h.appendChild(l1);
+    h.appendChild(l2);
+    var rule = el("div", "pnp-how-rule");
+    head.appendChild(pill);
+    head.appendChild(h);
+    head.appendChild(rule);
+    var steps = el("div", "pnp-how-steps");
+    [["01", "Choose the module"], ["02", "One API connects them all"], ["03", "Run it and go"]].forEach(function (s) {
+      var card = el("div", "pnp-how-card");
+      var num = el("span", "pnp-how-num");
+      num.appendChild(document.createTextNode(s[0]));
+      var t = el("h3", "pnp-how-title");
+      t.appendChild(document.createTextNode(s[1]));
+      card.appendChild(num);
+      card.appendChild(t);
+      steps.appendChild(card);
+    });
+    box.appendChild(head);
+    box.appendChild(steps);
+    return box;
+  }
+
+  function mountHow(quad) {
+    var sec = quad.closest ? quad.closest("section") : null;
+    if (!sec) return false;
+    var existing = sec.querySelector(".pnp-how");
+    if (!existing) {
+      ensureHowStyles();
+      var oldHead = sec.querySelector(".pnp-section-head");
+      if (oldHead && !oldHead.querySelector(".pnp-how-pill")) oldHead.style.display = "none";
+      quad.parentNode.insertBefore(buildHow(), quad);
+    }
+    var car = sec.querySelector(".pnp-carousel-wrap");
+    if (car) {
+      if (car._pnpCarousel) car._pnpCarousel.destroy();
+      if (car.parentNode) car.parentNode.removeChild(car);
+    }
+    quad.hidden = true;
+    quad.style.display = "none";
+    quad.setAttribute("data-pnp-swapped", "1");
+    return true;
+  }
+
   /* Keep exactly one carousel, sitting in the slot the app uses for the old cards. */
   function mount() {
     hidePrerenderResidue();
     var quad = document.querySelector(".pnp-quad-wrap");
+    if (quad && lang() === "en") { mountHow(quad); return true; }
     var wraps = [].slice.call(document.querySelectorAll(".pnp-carousel-wrap"));
     if (wraps.length > 1) {
       wraps.slice(1).forEach(function (extra) {
