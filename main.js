@@ -1,13 +1,13 @@
 const menuFix = document.createElement("link");
 menuFix.rel = "stylesheet";
-menuFix.href = "/assets/3-mobile-menu-fix.css";
+menuFix.href = "/assets/3-mobile-menu-fix.css?v=2";
 document.head.appendChild(menuFix);
 const svcCards = document.createElement("link");
 svcCards.rel = "stylesheet";
-svcCards.href = "/2-svc-cards.css";
+svcCards.href = "/2-svc-cards.css?v=2";
 document.head.appendChild(svcCards);
 const themeCss = document.createElement("link");
 themeCss.rel = "stylesheet";
-themeCss.href = "/theme.css?v=1";
+themeCss.href = "/theme.css?v=2";
 document.head.appendChild(themeCss);
 import "./5-28-main-patched.js?v=2";

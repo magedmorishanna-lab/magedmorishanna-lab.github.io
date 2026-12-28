@@ -5146,7 +5146,7 @@ body {
   color: #ffffff;
 }
 .pnp-ticker-sep {
-  color: #FF5256;
+  color:#D93A3E;
   margin: 0 16px;
 }
 @keyframes pnp-ticker {
@@ -5505,7 +5505,7 @@ body {
   transform: scale(1.12) rotate(-4deg);
 }
 .pnp-why-card--red .pnp-icon {
-  background: #fff1f1;
+  background: #E9FBF6;
   color: #FF5256;
 }
 .pnp-why-card-title {
@@ -5533,7 +5533,7 @@ body {
   text-underline-offset: 3px;
 }
 .pnp-why-card--red .pnp-tag {
-  color: #FF5256;
+  color:#D93A3E;
 }
 .pnp-arrow {
   width: 28px;
@@ -5953,7 +5953,7 @@ html[dir=rtl] .pnp-marquee {
   transform: rotate(-6deg) scale(1.08);
 }
 .pnp-offer-card--red .pnp-icon {
-  background: #fff1f1;
+  background: #E9FBF6;
   color: #FF5256;
 }
 .pnp-offer-title {
@@ -6157,7 +6157,7 @@ html[dir=rtl] .pnp-marquee {
   transform: rotate(-6deg) scale(1.08);
 }
 .pnp-intro-card--red .pnp-icon {
-  background: #fff1f1;
+  background: #E9FBF6;
   color: #FF5256;
 }
 .pnp-intro-title {
@@ -6330,8 +6330,16 @@ html[dir=rtl] .pnp-marquee {
     scroll-snap-align: start;
   }
   .pnp-purpose-bar {
-    border-radius: 22px;
-  }
+  margin-top: 18px;
+  background: #14141a;
+  border-radius: 999px;
+  padding: 14px 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
   .pnp-eco-bar {
     flex-direction: column;
     gap: 10px;
@@ -6646,7 +6654,7 @@ html[dir=rtl] .pnp-marquee {
   overflow: hidden;
 }
 .pnp-offer-card--red .pnp-offer-art {
-  background: #fff1f1;
+  background: #E9FBF6;
 }
 .pnp-offer-art svg {
   width: 100%;
@@ -7456,7 +7464,7 @@ body {
 }
 .pnp-zp--2,
 .pnp-zp--4 {
-  background: #fff3f3;
+  background: #E9FBF6;
   border-color: #ffd6d6;
 }
 .pnp-zp-head {
@@ -7784,7 +7792,7 @@ body {
   box-shadow: inset 0 0 0 5px #fff, inset 0 0 0 6.5px #d9cbff;
 }
 .pnp-seal--red {
-  background: #fff3f3;
+  background: #E9FBF6;
   border-color: #FF5256;
   color: #FF5256;
   box-shadow: inset 0 0 0 5px #fff, inset 0 0 0 6.5px #ffd6d6;
@@ -8179,7 +8187,7 @@ body {
   border: 1px solid #e3d9ff;
 }
 .pnp-wm-pocket--red {
-  background: #fff3f3;
+  background: #E9FBF6;
   border-color: #ffd6d6;
 }
 .pnp-wm-pocket em {
@@ -8204,7 +8212,7 @@ body {
   margin: 8px 16px;
   padding: 8px 12px;
   font-size: 12px;
-  background: #fff3f3;
+  background: #E9FBF6;
   color: #c93a3a;
   border-radius: 10px;
 }
@@ -8394,7 +8402,7 @@ body {
   display: inline-block;
   font-size: 12px;
   font-weight: 700;
-  color: #FF5256;
+  color:#D93A3E;
   margin-bottom: 8px;
 }
 .pnp-wp-rows > div,
@@ -12142,11 +12150,9 @@ html.pnp-narrow .pnp-section-head {
    pill and let the phrase wrap as bold white text. */
 @media (max-width: 760px) {
   .pnp-purpose-mark {
-    white-space: normal;
-    background: none;
-    padding: 0;
-    border-radius: 0;
-    font-weight: 700;
-    color: #ffffff;
-  }
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  padding: 1px 7px;
+  white-space: nowrap;
+}
 }

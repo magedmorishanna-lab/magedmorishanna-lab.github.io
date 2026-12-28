@@ -394,7 +394,7 @@ html[data-theme="dark"] .pnp-art-need {
   }
 }
 html[data-theme="dark"] .pnp-header.is-solid{border-bottom-color:rgba(255,255,255,0.12)}
-html[data-theme="dark"] .pnp-ticker-sep{color:#ff8a8d}
+html[data-theme="dark"] .pnp-ticker-sep{color:#FF5256}
 html[data-theme="dark"] .pnp-pill{background:#221c33;border:1px solid rgba(255,255,255,0.16);color:#a488ff}
 html[data-theme="dark"] .pnp-h2{color:#f5f3ff}
 html[data-theme="dark"] .pnp-lead{color:#bdb7cf}
@@ -406,12 +406,12 @@ html[data-theme="dark"] .pnp-card-detail{color:#bdb7cf}
 html[data-theme="dark"] .pnp-more{color:#a488ff}
 html[data-theme="dark"] .pnp-point-text{color:#cfc9de}
 html[data-theme="dark"] .pnp-why-card{background:#14121c;border:1.5px solid rgba(255,255,255,0.12)}
-html[data-theme="dark"] .pnp-why-card--red .pnp-icon{background:#2a1a20;color:#ff8a8d}
+html[data-theme="dark"] .pnp-why-card--red .pnp-icon{background:#221C33;color:#FF5256}
 html[data-theme="dark"] .pnp-why-card-title{color:#f5f3ff}
 html[data-theme="dark"] .pnp-tag{color:#a488ff}
-html[data-theme="dark"] .pnp-why-card--red .pnp-tag{color:#ff8a8d}
+html[data-theme="dark"] .pnp-why-card--red .pnp-tag{color:#FF5256}
 html[data-theme="dark"] .pnp-arrow{color:#a488ff}
-html[data-theme="dark"] .pnp-why-card--red .pnp-arrow{color:#ff8a8d}
+html[data-theme="dark"] .pnp-why-card--red .pnp-arrow{color:#FF5256}
 html[data-theme="dark"] .pnp-pillar{background:#171420;border:1px solid rgba(255,255,255,0.12)}
 html[data-theme="dark"] .pnp-pillar-name{color:#f5f3ff}
 html[data-theme="dark"] .pnp-pillar-detail{color:#bdb7cf}
@@ -427,29 +427,29 @@ html[data-theme="dark"] .pnp-stack-intro{color:#bdb7cf}
 html[data-theme="dark"] .pnp-stack-name{color:#f5f3ff}
 html[data-theme="dark"] .pnp-stack-detail{color:#bdb7cf}
 html[data-theme="dark"] .pnp-offer-card{background:#14121c;border:1.5px solid rgba(255,255,255,0.12)}
-html[data-theme="dark"] .pnp-offer-card--red .pnp-icon{background:#2a1a20;color:#ff8a8d}
+html[data-theme="dark"] .pnp-offer-card--red .pnp-icon{background:#221C33;color:#FF5256}
 html[data-theme="dark"] .pnp-offer-title{color:#a488ff}
-html[data-theme="dark"] .pnp-offer-card--red .pnp-offer-title{color:#ff8a8d}
-html[data-theme="dark"] .pnp-offer-card--red .pnp-more{color:#ff8a8d}
+html[data-theme="dark"] .pnp-offer-card--red .pnp-offer-title{color:#FF5256}
+html[data-theme="dark"] .pnp-offer-card--red .pnp-more{color:#FF5256}
 html[data-theme="dark"] .pnp-purpose-chip{background:#14121c}
 html[data-theme="dark"] .pnp-purpose-card--vision .pnp-purpose-chip{color:#ff6b6b}
 html[data-theme="dark"] .pnp-purpose-card--mission .pnp-purpose-chip{color:#a488ff}
 html[data-theme="dark"] .pnp-purpose-pill--white{background:#14121c;color:#f5f3ff}
 html[data-theme="dark"] .pnp-intro-card{background:#14121c;border:1.5px solid rgba(255,255,255,0.12)}
-html[data-theme="dark"] .pnp-intro-card--red .pnp-icon{background:#2a1a20;color:#ff8a8d}
+html[data-theme="dark"] .pnp-intro-card--red .pnp-icon{background:#221C33;color:#FF5256}
 html[data-theme="dark"] .pnp-intro-title{color:#f5f3ff}
 html[data-theme="dark"] .pnp-intro-mark{color:#a488ff}
-html[data-theme="dark"] .pnp-intro-card--red .pnp-intro-mark{color:#ff8a8d}
+html[data-theme="dark"] .pnp-intro-card--red .pnp-intro-mark{color:#FF5256}
 html[data-theme="dark"] .pnp-offer-art{background:#221c33}
-html[data-theme="dark"] .pnp-offer-card--red .pnp-offer-art{background:#2a1a20}
+html[data-theme="dark"] .pnp-offer-card--red .pnp-offer-art{background:#221C33}
 html[data-theme="dark"] .pnp-sp-lead{color:#cfc9de}
 html[data-theme="dark"] .pnp-sp-num{background:#221c33;color:#a488ff}
 html[data-theme="dark"] .pnp-sp-more a{color:#a488ff}
 html[data-theme="dark"] .pnp-four-lead{color:#bdb7cf}
 html[data-theme="dark"] .pnp-four-tile{background:#171420;border:1px solid rgba(255,255,255,0.12)}
-html[data-theme="dark"] .pnp-four-tile--02,html[data-theme="dark"] .pnp-four-tile--04{background:#2a1a20;border-color:rgba(255,138,141,0.25)}
+html[data-theme="dark"] .pnp-four-tile--02,html[data-theme="dark"] .pnp-four-tile--04{background:#221C33;border-color:rgba(255,138,141,0.25)}
 html[data-theme="dark"] .pnp-four-tag{color:#a488ff}
-html[data-theme="dark"] .pnp-four-tile--02 .pnp-four-tag,html[data-theme="dark"] .pnp-four-tile--04 .pnp-four-tag{color:#ff8a8d}
+html[data-theme="dark"] .pnp-four-tile--02 .pnp-four-tag,html[data-theme="dark"] .pnp-four-tile--04 .pnp-four-tag{color:#FF5256}
 html[data-theme="dark"] .pnp-bk-card{background:#14121c;border:1px solid rgba(255,255,255,0.12)}
 html[data-theme="dark"] .pnp-bk-steps li{color:#a9a2bd;border-top:3px solid rgba(255,255,255,0.12)}
 html[data-theme="dark"] .pnp-bk-steps li span{background:#221c33;color:#a488ff}
@@ -471,12 +471,12 @@ html[data-theme="dark"] .pnp-bk-check{color:#bdb7cf}
 html[data-theme="dark"] .pnp-zbar i{background:#2d2542}
 html[data-theme="dark"] .pnp-zbar span{color:#a488ff}
 html[data-theme="dark"] .pnp-zp{background:#221c33;border:1.5px solid rgba(255,255,255,0.16)}
-html[data-theme="dark"] .pnp-zp--2,html[data-theme="dark"] .pnp-zp--4{background:#2a1a20;border-color:rgba(255,138,141,0.25)}
+html[data-theme="dark"] .pnp-zp--2,html[data-theme="dark"] .pnp-zp--4{background:#221C33;border-color:rgba(255,138,141,0.25)}
 html[data-theme="dark"] .pnp-zp-head > span{color:#c9b4ff}
 html[data-theme="dark"] .pnp-zp h3{color:#f5f3ff}
 html[data-theme="dark"] .pnp-zp p{color:#bdb7cf}
 html[data-theme="dark"] .pnp-seal{background:#221c33;color:#a488ff}
-html[data-theme="dark"] .pnp-seal--red{background:#2a1a20;color:#ff8a8d}
+html[data-theme="dark"] .pnp-seal--red{background:#221C33;color:#FF5256}
 html[data-theme="dark"] .pnp-seal strong{color:#f5f3ff}
 html[data-theme="dark"] .pnp-ticks li{color:#cfc9de}
 html[data-theme="dark"] .pnp-deliv{background:#14121c}
@@ -487,16 +487,16 @@ html[data-theme="dark"] .pnp-dash-card{border:1px solid rgba(255,255,255,0.12)}
 html[data-theme="dark"] .pnp-dash-title{color:#f5f3ff}
 html[data-theme="dark"] .pnp-dash-li em{color:#cfc9de}
 html[data-theme="dark"] .pnp-dash-li u{color:#a488ff}
-html[data-theme="dark"] .pnp-dash-li u.is-red{color:#ff8a8d}
+html[data-theme="dark"] .pnp-dash-li u.is-red{color:#FF5256}
 html[data-theme="dark"] .pnp-dash-leg{color:#cfc9de}
 html[data-theme="dark"] .pnp-wm{background:#14121c;border:1px solid rgba(255,255,255,0.12)}
 html[data-theme="dark"] .pnp-wm-pocket{background:#221c33}
-html[data-theme="dark"] .pnp-wm-pocket--red{background:#2a1a20;border-color:rgba(255,138,141,0.25)}
+html[data-theme="dark"] .pnp-wm-pocket--red{background:#221C33;border-color:rgba(255,138,141,0.25)}
 html[data-theme="dark"] .pnp-wm-pocket em{color:#f5f3ff}
 html[data-theme="dark"] .pnp-wm-pocket small{color:#a9a2bd}
 html[data-theme="dark"] .pnp-wm-pocket strong{color:#a488ff}
-html[data-theme="dark"] .pnp-wm-pocket--red strong{color:#ff8a8d}
-html[data-theme="dark"] .pnp-wm-rule{background:#2a1a20;color:#ff8a8d}
+html[data-theme="dark"] .pnp-wm-pocket--red strong{color:#FF5256}
+html[data-theme="dark"] .pnp-wm-rule{background:#221C33;color:#FF5256}
 html[data-theme="dark"] .pnp-wm-list div{color:#f5f3ff}
 html[data-theme="dark"] .pnp-wm-list small{color:#a9a2bd}
 html[data-theme="dark"] .pnp-wm-list b.is-in{color:#4ddca0}
@@ -514,7 +514,7 @@ html[data-theme="dark"] .pnp-wp-strip small,html[data-theme="dark"] .pnp-wp-rows
 html[data-theme="dark"] .pnp-wp-lead,html[data-theme="dark"] .pnp-wp-p{color:#cfc9de}
 html[data-theme="dark"] .pnp-wp-cards{background:#14121c}
 html[data-theme="dark"] .pnp-wp-card p{color:#bdb7cf}
-html[data-theme="dark"] .pnp-wp-num{color:#ff8a8d}
+html[data-theme="dark"] .pnp-wp-num{color:#FF5256}
 html[data-theme="dark"] .pnp-wp-rows > div,html[data-theme="dark"] .pnp-wp-stack > div,html[data-theme="dark"] .pnp-wp-tl > div{background:#14121c}
 html[data-theme="dark"] .pnp-wp-list{background:#14121c}
 html[data-theme="dark"] .pnp-wp-list p{color:#bdb7cf}
@@ -525,7 +525,7 @@ html[data-theme="dark"] .pnp-wp-faq p{color:#cfc9de}
 html[data-theme="dark"] .pnp-wp-cta{background:linear-gradient(
       135deg,
       #f4efff,
-      #2a1a20)}
+      #221C33)}
 html[data-theme="dark"] .pnp-wp-cta p{color:#cfc9de}
 html[data-theme="dark"] .pnp-wp-tiny{color:#b9a3ff}
 html[data-theme="dark"] .pnp-wp-tx b{color:#ff9a9a}
@@ -534,9 +534,9 @@ html[data-theme="dark"] .pnp-flow-lead{color:#bdb7cf}
 html[data-theme="dark"] .pnp-flow-card{background:#14121c;border:1px solid rgba(255,255,255,0.12)}
 html[data-theme="dark"] .pnp-flow-name{color:#f5f3ff}
 html[data-theme="dark"] .pnp-flow-tag{color:#a488ff}
-html[data-theme="dark"] .pnp-flow-col--04 .pnp-flow-tag{color:#ff8a8d}
+html[data-theme="dark"] .pnp-flow-col--04 .pnp-flow-tag{color:#FF5256}
 html[data-theme="dark"] .pnp-flow-detail{color:#bdb7cf}
-html[data-theme="dark"] .pnp-flow-bar strong{color:#ff8a8d}
+html[data-theme="dark"] .pnp-flow-bar strong{color:#FF5256}
 html[data-theme="dark"] .pnp-flow-frame{background:linear-gradient(
       180deg,
       #171420 0%,
@@ -544,7 +544,7 @@ html[data-theme="dark"] .pnp-flow-frame{background:linear-gradient(
 html[data-theme="dark"] .pnp-quad-hub{background:#14121c}
 html[data-theme="dark"] .pnp-quad-hub-num{color:#a488ff}
 html[data-theme="dark"] .pnp-quad-hub-sub{color:#bdb7cf}
-html[data-theme="dark"] .pnp-quad-hub-big{color:#ff8a8d}
+html[data-theme="dark"] .pnp-quad-hub-big{color:#FF5256}
 html[data-theme="dark"] .pnp-sp-stepnum{color:#c9c2de}
 html[data-theme="dark"] .pnp-offer-card--red .pnp-sp-stepnum{color:#ffb3b3}
 html[data-theme="dark"] .pnp-hero--split .pnp-cta-ghost:hover{color:#a488ff}
@@ -565,7 +565,7 @@ html[data-theme="dark"] .pnp-app-leg{color:#bdb7cf}
 html[data-theme="dark"] .pnp-app-leg b{color:#f5f3ff}
 html[data-theme="dark"] .pnp-flt{background:#14121c}
 html[data-theme="dark"] .pnp-flt-ic{background:#221c33;color:#a488ff}
-html[data-theme="dark"] .pnp-flt-ic--red{background:#2a1a20;color:#ff8a8d}
+html[data-theme="dark"] .pnp-flt-ic--red{background:#221C33;color:#FF5256}
 html[data-theme="dark"] .pnp-flt-ic--soft{background:#221c33;color:#bda6ff}
 html[data-theme="dark"] .pnp-flt-tx b{color:#f5f3ff}
 html[data-theme="dark"] .pnp-flt-tx em{color:#a9a2bd}
@@ -603,8 +603,8 @@ html[data-theme="dark"] .pnp-search-hit-title{color:#f5f3ff}
 html[data-theme="dark"] .pnp-search-hit:hover .pnp-search-hit-title,html[data-theme="dark"] .pnp-search-hit.is-active .pnp-search-hit-title{color:#a488ff}
 html[data-theme="dark"] .pnp-search-hit-meta{color:#a9a2bd}
 html[data-theme="dark"] .pnp-search-hint,html[data-theme="dark"] .pnp-search-empty{color:#a9a2bd}
-html[data-theme="dark"] .pnp-four-tile--02 .pnp-four-tag,html[data-theme="dark"] .pnp-four-tile--04 .pnp-four-tag{color:#ff8a8d}
-html[data-theme="dark"] .pnp-zp--2,html[data-theme="dark"] .pnp-zp--4{background:#2a1a20;border-color:rgba(255,138,141,0.25)}
+html[data-theme="dark"] .pnp-four-tile--02 .pnp-four-tag,html[data-theme="dark"] .pnp-four-tile--04 .pnp-four-tag{color:#FF5256}
+html[data-theme="dark"] .pnp-zp--2,html[data-theme="dark"] .pnp-zp--4{background:#221C33;border-color:rgba(255,138,141,0.25)}
 html[data-theme="dark"] .pnp-wp-strip div{border-right:1px solid rgba(255,255,255,0.12)}
 html[data-theme="dark"] .pnp-wp-strip small,html[data-theme="dark"] .pnp-wp-rows small,html[data-theme="dark"] .pnp-wp-stack small,html[data-theme="dark"] .pnp-wp-tl small,html[data-theme="dark"] .pnp-wp-code2 small{color:#a488ff}
 html[data-theme="dark"] .pnp-wp-card{border-right:1px solid rgba(255,255,255,0.12);border-bottom:1px solid rgba(255,255,255,0.12)}
@@ -617,12 +617,12 @@ html[data-theme="dark"] .pnp-carousel-arrow{background:#14121c;color:#a488ff}
 html[data-theme="dark"] .pnp-carousel-arrow:hover{background:#171420}
 html[data-theme="dark"] .pnp-svc-card,html[data-theme="dark"] .pnp-svc-card--purple,html[data-theme="dark"] .pnp-svc-card--coral{background:#14121c !important;color:#f5f3ff !important}
 html[data-theme="dark"] .pnp-svc-ic{background:#221c33 !important;color:#a488ff !important}
-html[data-theme="dark"] .pnp-svc-card--coral .pnp-svc-ic{background:#2a1a20 !important;color:#ff8a8d !important}
+html[data-theme="dark"] .pnp-svc-card--coral .pnp-svc-ic{background:#221C33 !important;color:#FF5256 !important}
 html[data-theme="dark"] .pnp-svc-title{color:#f5f3ff !important}
 html[data-theme="dark"] .pnp-svc-list{color:#bdb7cf !important}
 html[data-theme="dark"] .pnp-svc-card--purple .pnp-svc-ic{color:#a488ff}
 html[data-theme="dark"] .pnp-quad-card .pnp-icon{background:#14121c;color:#a488ff}
-html[data-theme="dark"] .pnp-quad-card--02 .pnp-icon,html[data-theme="dark"] .pnp-quad-card--03 .pnp-icon{color:#ff8a8d}
+html[data-theme="dark"] .pnp-quad-card--02 .pnp-icon,html[data-theme="dark"] .pnp-quad-card--03 .pnp-icon{color:#FF5256}
 
 /* Late overrides: these must win over the generated mappings above. */
 
@@ -643,16 +643,9 @@ html[data-theme="dark"] .pnp-cell img:hover,
 html[data-theme="dark"] .pnp-cell img:focus-visible {
   opacity: 1;
 }
-html[data-theme="dark"] .pnp-purpose-card--vision .pnp-purpose-chip {
-  color: #ef4444;
-}
-html[data-theme="dark"] .pnp-purpose-card--mission .pnp-purpose-chip {
-  color: #4c02f9;
-}
-html[data-theme="dark"] .pnp-purpose-pill--white {
-  background: #f5f3ff;
-  color: #14141a;
-}
+html[data-theme="dark"] .pnp-purpose-card--vision .pnp-purpose-chip {color:#ff6b6b}
+html[data-theme="dark"] .pnp-purpose-card--mission .pnp-purpose-chip {color:#a488ff}
+html[data-theme="dark"] .pnp-purpose-pill--white {background:#14121c;color:#f5f3ff}
 html[data-theme="dark"] .pnp-ins-meta {
   color: #b9b0d6;
 }
